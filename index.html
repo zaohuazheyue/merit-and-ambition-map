@@ -13,7 +13,9 @@
 
 
 
+
 <html lang="zh">
+
 
 
 
@@ -43,7 +45,9 @@
 
 
 
+
 <meta charset="UTF-8">
+
 
 
 
@@ -73,7 +77,9 @@
 
 
 
+
 <title>11.25 – 11.29 · 志远行共学活动地图</title>
+
 
 
 
@@ -103,7 +109,9 @@
 
 
 
+
 <meta property="og:type" content="website">
+
 
 
 
@@ -133,7 +141,9 @@
 
 
 
+
 <meta property="og:description" content="11.21 – 11.22 北京 4 场活动：虎嗅F&M创新节 · 北京亲子棉花采摘周末营 · 北京昌平甘蔗采摘游 等">
+
 
 
 
@@ -163,7 +173,9 @@
 
 
 
+
 <meta property="og:image:width" content="1080">
+
 
 
 
@@ -193,7 +205,9 @@
 
 
 
+
 <meta property="og:url" content="https://zaohuazheyue.github.io/merit-and-ambition-map/">
+
 
 
 
@@ -223,7 +237,9 @@
 
 
 
+
 <meta itemprop="image" content="https://zaohuazheyue.github.io/merit-and-ambition-map/weixin_cover.png">
+
 
 
 
@@ -253,7 +269,9 @@
 
 
 
+
 <link href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" rel="stylesheet">
+
 
 
 
@@ -283,7 +301,9 @@
 
 
 
+
 <script src="https://unpkg.com/qrcode-generator@1.4.4/qrcode.js"></script>
+
 
 
 
@@ -313,7 +333,9 @@
 
 
 
+
 <style>
+
 
 
 
@@ -343,7 +365,9 @@
 
 
 
+
   .share-btn{
+
 
 
 
@@ -373,7 +397,9 @@
 
 
 
+
     background:linear-gradient(135deg,#ff4d4f,#ff7a45);color:#fff;font-size:12.5px;font-weight:700;
+
 
 
 
@@ -403,7 +429,9 @@
 
 
 
+
   }
+
 
 
 
@@ -448,7 +476,10 @@
 
 
 
+
+
   /* ===== 分享弹窗 ===== */
+
 
 
 
@@ -478,7 +509,9 @@
 
 
 
+
     position:fixed;inset:0;z-index:1600;display:none;background:rgba(6,14,24,.62);
+
 
 
 
@@ -508,7 +541,9 @@
 
 
 
+
   }
+
 
 
 
@@ -538,7 +573,9 @@
 
 
 
+
   .smodal .scard{
+
 
 
 
@@ -568,7 +605,9 @@
 
 
 
+
     border:1px solid #2b4766;border-radius:14px;padding:18px 18px 16px;
+
 
 
 
@@ -598,7 +637,9 @@
 
 
 
+
   }
+
 
 
 
@@ -628,7 +669,9 @@
 
 
 
+
     position:absolute;right:10px;top:8px;background:none;border:none;color:#7e96ae;
+
 
 
 
@@ -658,7 +701,9 @@
 
 
 
+
   }
+
 
 
 
@@ -688,7 +733,9 @@
 
 
 
+
   .smodal h3{font-size:15px;color:#ffd166;}
+
 
 
 
@@ -718,7 +765,9 @@
 
 
 
+
   .smodal .slab{display:block;font-size:11.5px;color:#8fa8c0;margin:14px 0 6px;}
+
 
 
 
@@ -748,7 +797,9 @@
 
 
 
+
   .smodal input{
+
 
 
 
@@ -778,6 +829,7 @@
 
 
 
+
     background:#0a1728;color:#eee;font-size:12px;
 
 
@@ -793,7 +845,9 @@
 
 
 
+
   }
+
 
 
 
@@ -823,7 +877,9 @@
 
 
 
+
   .smodal .stip2{font-size:10.5px;color:#8d9aa8;margin-top:6px;line-height:1.6;}
+
 
 
 
@@ -853,7 +909,9 @@
 
 
 
+
   .smodal .sbtns{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;}
+
 
 
 
@@ -883,7 +941,9 @@
 
 
 
+
     flex:1 1 44%;padding:9px;border-radius:7px;border:none;cursor:pointer;
+
 
 
 
@@ -913,7 +973,9 @@
 
 
 
+
   }
+
 
 
 
@@ -958,7 +1020,10 @@
 
 
 
+
+
   /* 微信卡片预览 */
+
 
 
 
@@ -988,7 +1053,9 @@
 
 
 
+
   .wxs-head{display:flex;align-items:center;gap:8px;font-size:12px;color:#8a8a8a;}
+
 
 
 
@@ -1018,7 +1085,9 @@
 
 
 
+
     width:26px;height:26px;border-radius:50%;display:flex;align-items:center;justify-content:center;
+
 
 
 
@@ -1048,7 +1117,9 @@
 
 
 
+
   }
+
 
 
 
@@ -1078,7 +1149,9 @@
 
 
 
+
   .wxs-thumb{width:100%;border-radius:4px;display:block;background:#f0f0f0;}
+
 
 
 
@@ -1108,7 +1181,9 @@
 
 
 
+
 </style>
+
 
 
 
@@ -1138,7 +1213,9 @@
 
 
 
+
   *{margin:0;padding:0;box-sizing:border-box;}
+
 
 
 
@@ -1183,7 +1260,10 @@
 
 
 
+
+
   /* ===== 顶部：出发地栏 ===== */
+
 
 
 
@@ -1213,7 +1293,9 @@
 
 
 
+
     flex:none;display:flex;align-items:center;gap:8px;height:46px;padding:0 14px;
+
 
 
 
@@ -1243,7 +1325,9 @@
 
 
 
+
   }
+
 
 
 
@@ -1273,7 +1357,9 @@
 
 
 
+
   .originbar input{
+
 
 
 
@@ -1303,6 +1389,7 @@
 
 
 
+
     border:1px solid #2f4a6b;background:#0a1728;color:#eee;font-size:12.5px;
 
 
@@ -1318,7 +1405,9 @@
 
 
 
+
   }
+
 
 
 
@@ -1348,7 +1437,9 @@
 
 
 
+
   .originbar button{
+
 
 
 
@@ -1378,7 +1469,9 @@
 
 
 
+
     font-size:12.5px;cursor:pointer;white-space:nowrap;
+
 
 
 
@@ -1408,6 +1501,7 @@
 
 
 
+
   .originbar button.ghostbtn{background:transparent;border:1px solid #3a5a80;color:#a9c4e0;}
 
 
@@ -1423,7 +1517,9 @@
 
 
 
+
   .originbar .ob-status{color:#7e96ae;font-size:11.5px;margin-left:2px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+
 
 
 
@@ -1468,7 +1564,10 @@
 
 
 
+
+
   /* ===== 主体：地图舞台 ===== */
+
 
 
 
@@ -1498,7 +1597,9 @@
 
 
 
+
   #stage{flex:1;min-height:0;position:relative;overflow:hidden;background:#e9e2d4;}
+
 
 
 
@@ -1543,7 +1644,10 @@
 
 
 
+
+
   /* 云雾 */
+
 
 
 
@@ -1573,7 +1677,9 @@
 
 
 
+
     position:absolute;inset:0;z-index:500;pointer-events:none;
+
 
 
 
@@ -1603,7 +1709,9 @@
 
 
 
+
       radial-gradient(ellipse at 0% 0%,  rgba(200,210,230,.45), transparent 40%),
+
 
 
 
@@ -1633,7 +1741,9 @@
 
 
 
+
       radial-gradient(ellipse at 0% 100%, rgba(180,195,220,.45), transparent 40%),
+
 
 
 
@@ -1663,7 +1773,9 @@
 
 
 
+
     -webkit-mask:radial-gradient(ellipse 65% 65% at 50% 50%, transparent 55%, black 100%);
+
 
 
 
@@ -1693,6 +1805,7 @@
 
 
 
+
     animation:drift 80s ease-in-out infinite alternate;
 
 
@@ -1708,7 +1821,9 @@
 
 
 
+
   }
+
 
 
 
@@ -1753,7 +1868,10 @@
 
 
 
+
+
   /* 舞台顶部说明 */
+
 
 
 
@@ -1783,7 +1901,9 @@
 
 
 
+
     position:absolute;left:50%;top:12px;transform:translateX(-50%);
+
 
 
 
@@ -1813,7 +1933,9 @@
 
 
 
+
     background:rgba(13,27,42,.82);border:1px solid rgba(255,209,102,.35);
+
 
 
 
@@ -1843,6 +1965,7 @@
 
 
 
+
   }
 
 
@@ -1858,7 +1981,9 @@
 
 
 
+
   .stage-head b{font-size:14px;color:#ffd166;letter-spacing:.5px;}
+
 
 
 
@@ -1903,7 +2028,10 @@
 
 
 
+
+
   /* SVG 连线层 */
+
 
 
 
@@ -1933,6 +2061,7 @@
 
 
 
+
   #wire path{fill:none;stroke-width:1.5;opacity:.8;stroke-dasharray:6 4;animation:dashFlow 1.2s linear infinite;}
 
 
@@ -1948,7 +2077,9 @@
 
 
 
+
   #wire path.hot{stroke-width:3;opacity:1;stroke-dasharray:none;}
+
 
 
 
@@ -1993,7 +2124,10 @@
 
 
 
+
+
   /* ===== 便利贴 ===== */
+
 
 
 
@@ -2023,7 +2157,9 @@
 
 
 
+
     position:absolute;z-index:700;width:238px;
+
 
 
 
@@ -2053,7 +2189,9 @@
 
 
 
+
     background:var(--note,#fff3b0);color:#3b2f2f;
+
 
 
 
@@ -2083,7 +2221,9 @@
 
 
 
+
     transform:translate(-50%,-50%) rotate(var(--tilt,-1.4deg));
+
 
 
 
@@ -2113,7 +2253,9 @@
 
 
 
+
     cursor:pointer;
+
 
 
 
@@ -2143,7 +2285,9 @@
 
 
 
+
   }
+
 
 
 
@@ -2173,7 +2317,9 @@
 
 
 
+
     content:'';position:absolute;top:-9px;left:50%;width:78px;height:20px;
+
 
 
 
@@ -2203,7 +2349,9 @@
 
 
 
+
     background:rgba(255,255,255,.55);
+
 
 
 
@@ -2233,6 +2381,7 @@
 
 
 
+
     box-shadow:0 1px 3px rgba(0,0,0,.15);
 
 
@@ -2248,7 +2397,9 @@
 
 
 
+
   }
+
 
 
 
@@ -2278,7 +2429,9 @@
 
 
 
+
     content:'';position:absolute;right:0;bottom:0;width:20px;height:20px;border-radius:0 0 3px 0;
+
 
 
 
@@ -2308,6 +2461,7 @@
 
 
 
+
   }
 
 
@@ -2323,7 +2477,9 @@
 
 
 
+
   .clue:hover{transform:translate(-50%,-50%) rotate(0deg) scale(1.035);z-index:850;}
+
 
 
 
@@ -2368,7 +2524,10 @@
 
 
 
+
+
   /* 活动多的时候自动收紧，避免卡片叠在一起 */
+
 
 
 
@@ -2398,7 +2557,9 @@
 
 
 
+
   .clue.small h5{font-size:12.5px;}
+
 
 
 
@@ -2428,7 +2589,9 @@
 
 
 
+
   .clue.tiny{width:200px;font-size:11px;padding:12px 10px 9px;}
+
 
 
 
@@ -2458,7 +2621,9 @@
 
 
 
+
   .clue.tiny .row.dur,.clue.tiny .row.loc{display:none;}
+
 
 
 
@@ -2488,7 +2653,9 @@
 
 
 
+
   .clue.tiny .go{font-size:11px;padding:5px 0;margin-top:7px;}
+
 
 
 
@@ -2533,7 +2700,10 @@
 
 
 
+
+
   .clue .tag{
+
 
 
 
@@ -2563,7 +2733,9 @@
 
 
 
+
     color:#fff;background:var(--accent,#c98a00);
+
 
 
 
@@ -2593,7 +2765,9 @@
 
 
 
+
   }
+
 
 
 
@@ -2623,7 +2797,9 @@
 
 
 
+
   .clue .rows{border-top:1px dashed rgba(0,0,0,.22);padding-top:7px;}
+
 
 
 
@@ -2653,7 +2829,9 @@
 
 
 
+
   .clue .row i{font-style:normal;flex:none;width:16px;opacity:.75;}
+
 
 
 
@@ -2683,7 +2861,9 @@
 
 
 
+
   .clue .row.fee span{font-weight:700;color:#1b7a4b;}
+
 
 
 
@@ -2728,7 +2908,10 @@
 
 
 
+
+
   .clue .links{
+
 
 
 
@@ -2758,6 +2941,7 @@
 
 
 
+
     display:flex;flex-wrap:wrap;gap:4px;align-items:center;
 
 
@@ -2773,7 +2957,9 @@
 
 
 
+
   }
+
 
 
 
@@ -2803,7 +2989,9 @@
 
 
 
+
   .chip{
+
 
 
 
@@ -2833,7 +3021,9 @@
 
 
 
+
     border:1px solid rgba(0,0,0,.16);border-radius:10px;padding:1px 8px;
+
 
 
 
@@ -2863,7 +3053,9 @@
 
 
 
+
   }
+
 
 
 
@@ -2893,7 +3085,9 @@
 
 
 
+
   .chip.mini{background:rgba(255,255,255,.55);border-style:dashed;}
+
 
 
 
@@ -2938,7 +3132,10 @@
 
 
 
+
+
   /* 查询交通按钮 */
+
 
 
 
@@ -2968,7 +3165,9 @@
 
 
 
+
     display:block;width:100%;margin-top:9px;padding:6px 0;
+
 
 
 
@@ -2998,7 +3197,9 @@
 
 
 
+
     background:rgba(255,255,255,.78);color:#243b53;
+
 
 
 
@@ -3028,6 +3229,7 @@
 
 
 
+
     transition:background .15s,transform .12s;
 
 
@@ -3043,7 +3245,9 @@
 
 
 
+
   }
+
 
 
 
@@ -3088,7 +3292,10 @@
 
 
 
+
+
   /* ===== 交通方案弹窗 ===== */
+
 
 
 
@@ -3118,7 +3325,9 @@
 
 
 
+
     position:fixed;inset:0;z-index:1500;display:none;
+
 
 
 
@@ -3148,6 +3357,7 @@
 
 
 
+
     align-items:center;justify-content:center;
 
 
@@ -3163,7 +3373,9 @@
 
 
 
+
   }
+
 
 
 
@@ -3193,7 +3405,9 @@
 
 
 
+
   .modal-card{
+
 
 
 
@@ -3223,7 +3437,9 @@
 
 
 
+
     background:#12233a;border:1px solid #2b4766;border-radius:12px;
+
 
 
 
@@ -3253,7 +3469,9 @@
 
 
 
+
   }
+
 
 
 
@@ -3283,7 +3501,9 @@
 
 
 
+
     position:absolute;right:10px;top:8px;background:none;border:none;color:#7e96ae;
+
 
 
 
@@ -3313,7 +3533,9 @@
 
 
 
+
   }
+
 
 
 
@@ -3343,6 +3565,7 @@
 
 
 
+
   .modal-card h3{font-size:15px;color:#ffd166;padding-right:24px;line-height:1.4;}
 
 
@@ -3358,7 +3581,9 @@
 
 
 
+
   .modal-card .sub{font-size:11.5px;color:#8fa8c0;margin:6px 0 12px;line-height:1.5;}
+
 
 
 
@@ -3403,7 +3628,10 @@
 
 
 
+
+
   .mode{
+
 
 
 
@@ -3433,6 +3661,7 @@
 
 
 
+
     padding:10px 12px;margin-bottom:8px;
 
 
@@ -3448,7 +3677,9 @@
 
 
 
+
   }
+
 
 
 
@@ -3478,7 +3709,9 @@
 
 
 
+
   .mode-h .ico{font-size:14px;}
+
 
 
 
@@ -3508,7 +3741,9 @@
 
 
 
+
   .mode-h .t{margin-left:auto;color:#7ee0b0;font-weight:700;font-size:13px;white-space:nowrap;}
+
 
 
 
@@ -3538,7 +3773,9 @@
 
 
 
+
   .mode-a{
+
 
 
 
@@ -3568,6 +3805,7 @@
 
 
 
+
     border-bottom:1px dashed rgba(142,197,255,.5);
 
 
@@ -3583,7 +3821,9 @@
 
 
 
+
   }
+
 
 
 
@@ -3613,7 +3853,9 @@
 
 
 
+
   .modal-foot{display:flex;gap:8px;margin-top:12px;}
+
 
 
 
@@ -3643,7 +3885,9 @@
 
 
 
+
     flex:1;padding:8px;border-radius:7px;border:1px solid #3a5a80;
+
 
 
 
@@ -3673,6 +3917,7 @@
 
 
 
+
   }
 
 
@@ -3688,7 +3933,9 @@
 
 
 
+
   .modal-foot button:hover{border-color:#8ec5ff;color:#fff;}
+
 
 
 
@@ -3733,7 +3980,10 @@
 
 
 
+
+
   /* 底部三栏 */
+
 
 
 
@@ -3763,7 +4013,9 @@
 
 
 
+
   .tab-nav{flex:none;width:150px;display:flex;flex-direction:column;}
+
 
 
 
@@ -3793,7 +4045,9 @@
 
 
 
+
     cursor:pointer;border-left:3px solid transparent;text-align:left;padding-left:14px;}
+
 
 
 
@@ -3823,7 +4077,9 @@
 
 
 
+
   .tab-content{flex:1;overflow-y:auto;background:#1c3252;padding:16px;}
+
 
 
 
@@ -3853,7 +4109,9 @@
 
 
 
+
         display:flex;justify-content:space-between;align-items:center;gap:12px;}
+
 
 
 
@@ -3883,7 +4141,9 @@
 
 
 
+
   .item .s{font-size:11px;color:#8aa0b8;margin-top:3px;line-height:1.5;}
+
 
 
 
@@ -3913,7 +4173,9 @@
 
 
 
+
   .pts{color:#ffd166;font-weight:bold;background:none;border:none;cursor:pointer;font-size:13px;flex:none;}
+
 
 
 
@@ -3943,6 +4205,7 @@
 
 
 
+
   .share-box{display:flex;gap:8px;margin-bottom:12px;}
 
 
@@ -3958,7 +4221,9 @@
 
 
 
+
   .share-box input{flex:1;padding:8px 10px;border-radius:6px;border:1px solid #345;background:#0d1b2a;color:#eee;font-size:12.5px;}
+
 
 
 
@@ -4003,7 +4268,10 @@
 
 
 
+
+
   /* 出发地标记 */
+
 
 
 
@@ -4033,7 +4301,9 @@
 
 
 
+
     width:22px;height:22px;border-radius:50%;background:#4361ee;border:3px solid #fff;
+
 
 
 
@@ -4063,6 +4333,7 @@
 
 
 
+
     display:flex;align-items:center;justify-content:center;font-size:10px;
 
 
@@ -4078,7 +4349,10 @@
 
 
 
+
   }
+
+
 
 
 
@@ -4123,7 +4397,9 @@
 
 
 
+
   #toast{
+
 
 
 
@@ -4153,7 +4429,9 @@
 
 
 
+
     background:rgba(13,27,42,.95);color:#ffd166;border:1px solid rgba(255,209,102,.4);
+
 
 
 
@@ -4183,7 +4461,9 @@
 
 
 
+
     transition:.25s;z-index:2000;
+
 
 
 
@@ -4213,7 +4493,9 @@
 
 
 
+
   #toast.on{opacity:1;transform:translateX(-50%) translateY(0);}
+
 
 
 
@@ -4243,7 +4525,9 @@
 
 
 
+
 </head>
+
 
 
 
@@ -4288,7 +4572,10 @@
 
 
 
+
+
 <div class="main">
+
 
 
 
@@ -4318,7 +4605,9 @@
 
 
 
+
   <div class="originbar">
+
 
 
 
@@ -4348,7 +4637,9 @@
 
 
 
+
     <input id="originInput" placeholder="输入住址或常去地点，如：海淀区紫竹桥 / 天通苑">
+
 
 
 
@@ -4378,7 +4669,9 @@
 
 
 
+
     <button class="ghostbtn" onclick="locateMe()">用当前位置</button>
+
 
 
 
@@ -4408,6 +4701,7 @@
 
 
 
+
     <button class="share-btn" onclick="openShare()">📤 分享封面</button>
 
 
@@ -4423,7 +4717,10 @@
 
 
 
+
   </div>
+
+
 
 
 
@@ -4468,7 +4765,9 @@
 
 
 
+
     <div id="map"></div>
+
 
 
 
@@ -4498,7 +4797,9 @@
 
 
 
+
     <div class="stage-head">
+
 
 
 
@@ -4528,7 +4829,9 @@
 
 
 
+
       <span>顶部填「出发地」→ 点便利贴的「查询交通」= 步行 / 公交 / 打车三种方案</span>
+
 
 
 
@@ -4558,7 +4861,9 @@
 
 
 
+
     <svg id="wire"></svg>
+
 
 
 
@@ -4588,7 +4893,10 @@
 
 
 
+
 </div>
+
+
 
 
 
@@ -4633,7 +4941,9 @@
 
 
 
+
   <div class="tab-nav">
+
 
 
 
@@ -4663,7 +4973,9 @@
 
 
 
+
     <button onclick="switchTab(1)">💬 收获总结分享</button>
+
 
 
 
@@ -4693,7 +5005,9 @@
 
 
 
+
   </div>
+
 
 
 
@@ -4723,7 +5037,9 @@
 
 
 
+
   <div class="tab-content" id="tab1" style="display:none"></div>
+
 
 
 
@@ -4753,7 +5069,10 @@
 
 
 
+
 </div>
+
+
 
 
 
@@ -4798,7 +5117,9 @@
 
 
 
+
 <div id="tmodal" class="modal" onclick="if(event.target===this)closeTraffic()">
+
 
 
 
@@ -4828,7 +5149,9 @@
 
 
 
+
     <button class="close" onclick="closeTraffic()">×</button>
+
 
 
 
@@ -4858,7 +5181,9 @@
 
 
 
+
     <p class="sub" id="tmSub"></p>
+
 
 
 
@@ -4888,7 +5213,9 @@
 
 
 
+
     <div class="modal-foot">
+
 
 
 
@@ -4918,7 +5245,9 @@
 
 
 
+
       <button onclick="clearRoute()">清除路线</button>
+
 
 
 
@@ -4948,7 +5277,9 @@
 
 
 
+
     <p class="tip">
+
 
 
 
@@ -4978,7 +5309,9 @@
 
 
 
+
       打车费按北京出租车估价（起步 13 元 / 3 km，之后约 2.3 元每公里）。
+
 
 
 
@@ -5008,7 +5341,9 @@
 
 
 
+
     </p>
+
 
 
 
@@ -5038,7 +5373,10 @@
 
 
 
+
 </div>
+
+
 
 
 
@@ -5098,7 +5436,10 @@
 
 
 
+
+
 <script>
+
 
 
 
@@ -5128,7 +5469,9 @@
 
 
 
+
    ① 地图 → ② 数据 → ③ 渲染 → ④ 出发地 → ⑤ 交通方案
+
 
 
 
@@ -5173,7 +5516,10 @@
 
 
 
+
+
 /* ---------- ① 地图初始化 ---------- */
+
 
 
 
@@ -5203,7 +5549,10 @@
 
 
 
+
 const TDT_KEY = "3dc2be715a8be693db753a0a75b74748";
+
+
 
 
 
@@ -5263,7 +5612,10 @@ const map = L.map("map", { center:[39.9042,116.4074], zoom:11 });
 
 
 
+
+
 /* 坐标系：天地图底图用 WGS84，高德底图用 GCJ-02 —— 按底图自动转换，避免点位偏 300–500 米 */
+
 
 
 
@@ -5293,6 +5645,7 @@ const USE_GCJ = !TDT_KEY;
 
 
 
+
 function toMapLL(lat, lng){ return USE_GCJ ? wgs2gcj(lat, lng) : [lat, lng]; }    // 外部 WGS → 底图
 
 
@@ -5308,7 +5661,9 @@ function toMapLL(lat, lng){ return USE_GCJ ? wgs2gcj(lat, lng) : [lat, lng]; }  
 
 
 
+
 function fromMapLL(lat, lng){ return USE_GCJ ? gcj2wgs(lat, lng) : [lat, lng]; }  // 底图 → 外部 WGS
+
 
 
 
@@ -5353,7 +5708,10 @@ function toGcjLL(lat, lng){ return USE_GCJ ? [lat, lng] : wgs2gcj(lat, lng); }  
 
 
 
+
+
 if(TDT_KEY){
+
 
 
 
@@ -5383,6 +5741,7 @@ if(TDT_KEY){
 
 
 
+
     subdomains:["0","1","2","3","4","5","6","7"], maxZoom:18, attribution:"© 天地图"
 
 
@@ -5398,7 +5757,9 @@ if(TDT_KEY){
 
 
 
+
   }).addTo(map);
+
 
 
 
@@ -5428,6 +5789,7 @@ if(TDT_KEY){
 
 
 
+
     subdomains:["0","1","2","3","4","5","6","7"]
 
 
@@ -5443,7 +5805,9 @@ if(TDT_KEY){
 
 
 
+
   }).addTo(map);
+
 
 
 
@@ -5473,7 +5837,9 @@ if(TDT_KEY){
 
 
 
+
   L.tileLayer("https://webrd0{s}.is.autonavi.com/appmaptile?lang=zh_cn&size=1&scale=1&style=8&x={x}&y={y}&z={z}", {
+
 
 
 
@@ -5503,7 +5869,9 @@ if(TDT_KEY){
 
 
 
+
   }).addTo(map);
+
 
 
 
@@ -5548,7 +5916,10 @@ if(TDT_KEY){
 
 
 
+
+
 /* ---------- ② 唯一一份数据 ---------- */
+
 
 
 
@@ -5578,7 +5949,9 @@ const COLORS = {charity:"#e0a020", explore:"#2f9e6e", workshop:"#7c6df2"};
 
 
 
+
 const NOTE   = {charity:"#fff3b0", explore:"#d8f3dc", workshop:"#e5dbff"};
+
 
 
 
@@ -5623,6 +5996,8 @@ const TAG    = {charity:"公益",   explore:"探索",    workshop:"工坊"};
 
 
 
+
+
 const LINK_HUDONG_H5   = "https://h5-party-jfy77.hudongba.com/party/jfy77.html?inviteCode=ED93531CCDF039EDCC621B22FF01EBBD";
 
 
@@ -5638,7 +6013,9 @@ const LINK_HUDONG_H5   = "https://h5-party-jfy77.hudongba.com/party/jfy77.html?i
 
 
 
+
 const LINK_HUDONG_MINI = "#小程序://互动吧/Y33bi3lZpzayIwf";
+
 
 
 
@@ -5683,7 +6060,10 @@ const LINK_WX          = "https://mp.weixin.qq.com/s/2Se1YWpCiyOVRAe1vBD0nQ";
 
 
 
+
+
 /* 坐标为地点大致位置，仅用于地图示意 */
+
 
 
 
@@ -5861,7 +6241,10 @@ const activities = [
 
 
 
+
+
 const markers = {};
+
 
 
 
@@ -5891,7 +6274,9 @@ const clueEls = {};
 
 
 
+
 let state = { checkin:{}, shares:[] };
+
 
 
 
@@ -5936,7 +6321,10 @@ let fitted = false;
 
 
 
+
+
 /* 出发地 */
+
 
 
 
@@ -5966,6 +6354,7 @@ let ORIGIN = null;              // {lat,lng,name}
 
 
 
+
 let originLayer = null;
 
 
@@ -5981,7 +6370,9 @@ let originLayer = null;
 
 
 
+
 let routeLayer  = null;
+
 
 
 
@@ -6026,6 +6417,8 @@ let trafficTarget = null;       // 当前查询的活动
 
 
 
+
+
 /* ---------- ③ 渲染：marker + 便利贴 ---------- */
 
 
@@ -6041,7 +6434,9 @@ let trafficTarget = null;       // 当前查询的活动
 
 
 
+
 const wire  = document.getElementById("wire");
+
 
 
 
@@ -6086,7 +6481,10 @@ const stage = document.getElementById("stage");
 
 
 
+
+
 function popupHTML(a){
+
 
 
 
@@ -6116,7 +6514,9 @@ function popupHTML(a){
 
 
 
+
       ? `<a href="${l.url}" target="_blank" rel="noopener">${l.label}</a>`
+
 
 
 
@@ -6146,7 +6546,9 @@ function popupHTML(a){
 
 
 
+
   const feeNote = a.feeNote ? `<br><span style="color:#8a6d3b">票价：${a.feeNote}</span>` : "";
+
 
 
 
@@ -6176,7 +6578,9 @@ function popupHTML(a){
 
 
 
+
   return `<b>${a.name}</b><br>
+
 
 
 
@@ -6206,7 +6610,9 @@ function popupHTML(a){
 
 
 
+
     📍 ${a.place}<br>
+
 
 
 
@@ -6236,6 +6642,7 @@ function popupHTML(a){
 
 
 
+
     报名：${links || "见主办方页面"}${note}`;
 
 
@@ -6251,7 +6658,10 @@ function popupHTML(a){
 
 
 
+
 }
+
+
 
 
 
@@ -6296,7 +6706,9 @@ function renderAll(){
 
 
 
+
   Object.values(markers).forEach(m=>map.removeLayer(m));
+
 
 
 
@@ -6326,7 +6738,9 @@ function renderAll(){
 
 
 
+
   document.querySelectorAll(".clue").forEach(e=>e.remove());
+
 
 
 
@@ -6371,7 +6785,10 @@ function renderAll(){
 
 
 
+
+
   activities.forEach((a, idx)=>{
+
 
 
 
@@ -6401,7 +6818,9 @@ function renderAll(){
 
 
 
+
       radius:8, color:COLORS[a.type], fillColor:COLORS[a.type],
+
 
 
 
@@ -6431,6 +6850,7 @@ function renderAll(){
 
 
 
+
     }).addTo(map).bindPopup(popupHTML(a), {maxWidth:300});
 
 
@@ -6446,7 +6866,9 @@ function renderAll(){
 
 
 
+
     m.on("click", ()=>highlight(a.id,false));
+
 
 
 
@@ -6491,7 +6913,10 @@ function renderAll(){
 
 
 
+
+
     const side = idx % 2 === 0 ? "left" : "right";
+
 
 
 
@@ -6521,7 +6946,9 @@ function renderAll(){
 
 
 
+
     el.className = `clue ${side}`;
+
 
 
 
@@ -6551,6 +6978,7 @@ function renderAll(){
 
 
 
+
     el.style.setProperty("--note", NOTE[a.type]);
 
 
@@ -6566,7 +6994,9 @@ function renderAll(){
 
 
 
+
     el.style.setProperty("--accent", COLORS[a.type]);
+
 
 
 
@@ -6611,6 +7041,8 @@ function renderAll(){
 
 
 
+
+
     const chips = a.links.map(l=> l.url.startsWith("http")
 
 
@@ -6626,7 +7058,9 @@ function renderAll(){
 
 
 
+
       ? `<a class="chip" href="${l.url}" target="_blank" rel="noopener" title="${l.url}">${l.label}</a>`
+
 
 
 
@@ -6671,7 +7105,10 @@ function renderAll(){
 
 
 
+
+
     el.innerHTML = `
+
 
 
 
@@ -6701,7 +7138,9 @@ function renderAll(){
 
 
 
+
       <h5>${a.name}</h5>
+
 
 
 
@@ -6731,7 +7170,9 @@ function renderAll(){
 
 
 
+
         <div class="row"><i>🗓</i><span>${a.date} ${a.time}</span></div>
+
 
 
 
@@ -6761,7 +7202,9 @@ function renderAll(){
 
 
 
+
         <div class="row loc"><i>📍</i><span>${a.place}</span></div>
+
 
 
 
@@ -6791,7 +7234,9 @@ function renderAll(){
 
 
 
+
       </div>
+
 
 
 
@@ -6821,7 +7266,9 @@ function renderAll(){
 
 
 
+
       <button class="go" data-go="1">🚦 查询交通</button>
+
 
 
 
@@ -6866,7 +7313,10 @@ function renderAll(){
 
 
 
+
+
     el.querySelectorAll("a").forEach(x=>x.addEventListener("click", e=>e.stopPropagation()));
+
 
 
 
@@ -6896,7 +7346,9 @@ function renderAll(){
 
 
 
+
       e.stopPropagation();
+
 
 
 
@@ -6926,7 +7378,9 @@ function renderAll(){
 
 
 
+
     }));
+
 
 
 
@@ -6956,7 +7410,9 @@ function renderAll(){
 
 
 
+
       e.stopPropagation();
+
 
 
 
@@ -6986,6 +7442,7 @@ function renderAll(){
 
 
 
+
     });
 
 
@@ -7001,7 +7458,9 @@ function renderAll(){
 
 
 
+
     el.addEventListener("click", ()=>highlight(a.id,true));
+
 
 
 
@@ -7046,7 +7505,10 @@ function renderAll(){
 
 
 
+
+
     stage.appendChild(el);
+
 
 
 
@@ -7076,7 +7538,10 @@ function renderAll(){
 
 
 
+
   });
+
+
 
 
 
@@ -7121,7 +7586,9 @@ function renderAll(){
 
 
 
+
     fitted = true;
+
 
 
 
@@ -7151,7 +7618,9 @@ function renderAll(){
 
 
 
+
       const padX = Math.min(300, Math.max(90, stage.clientWidth * 0.20));
+
 
 
 
@@ -7181,7 +7650,9 @@ function renderAll(){
 
 
 
+
         paddingTopLeft:[padX, 80], paddingBottomRight:[padX, 80], maxZoom:12
+
 
 
 
@@ -7211,6 +7682,7 @@ function renderAll(){
 
 
 
+
     }, 60);
 
 
@@ -7226,7 +7698,10 @@ function renderAll(){
 
 
 
+
   }
+
+
 
 
 
@@ -7271,6 +7746,7 @@ function renderAll(){
 
 
 
+
   renderTabs();
 
 
@@ -7286,7 +7762,10 @@ function renderAll(){
 
 
 
+
 }
+
+
 
 
 
@@ -7331,7 +7810,9 @@ function renderAll(){
 
 
 
+
 let rafId = null;
+
 
 
 
@@ -7361,7 +7842,9 @@ function relayout(){
 
 
 
+
   const W = stage.clientWidth, H = stage.clientHeight;
+
 
 
 
@@ -7391,7 +7874,9 @@ function relayout(){
 
 
 
+
   wire.setAttribute("viewBox", `0 0 ${W} ${H}`);
+
 
 
 
@@ -7436,7 +7921,10 @@ function relayout(){
 
 
 
+
+
   const perCol = {left:0, right:0};
+
 
 
 
@@ -7466,7 +7954,9 @@ function relayout(){
 
 
 
+
   const maxPer = Math.max(perCol.left, perCol.right);
+
 
 
 
@@ -7496,7 +7986,9 @@ function relayout(){
 
 
 
+
   document.querySelectorAll(".clue").forEach(el=>{
+
 
 
 
@@ -7526,7 +8018,9 @@ function relayout(){
 
 
 
+
     el.classList.toggle("tiny",  level === "tiny");
+
 
 
 
@@ -7556,7 +8050,9 @@ function relayout(){
 
 
 
+
   const cardW = level === "tiny" ? 200 : (level === "small" ? 212 : 238);
+
 
 
 
@@ -7586,7 +8082,9 @@ function relayout(){
 
 
 
+
   const cxMap = {
+
 
 
 
@@ -7616,6 +8114,7 @@ function relayout(){
 
 
 
+
     right: Math.min(W - halfW - 16, W * 0.865)
 
 
@@ -7631,7 +8130,10 @@ function relayout(){
 
 
 
+
   };
+
+
 
 
 
@@ -7676,7 +8178,9 @@ function relayout(){
 
 
 
+
     const list = activities.filter(a=>clueEls[a.id] && clueEls[a.id].side===side)
+
 
 
 
@@ -7706,7 +8210,9 @@ function relayout(){
 
 
 
+
     const n = list.length;
+
 
 
 
@@ -7736,7 +8242,9 @@ function relayout(){
 
 
 
+
     list.forEach((a,i)=>{
+
 
 
 
@@ -7766,6 +8274,7 @@ function relayout(){
 
 
 
+
       const cy = (i+0.5) * H / n;
 
 
@@ -7781,7 +8290,9 @@ function relayout(){
 
 
 
+
       clueEls[a.id].el.style.left = cx+"px";
+
 
 
 
@@ -7826,7 +8337,10 @@ function relayout(){
 
 
 
+
+
       const pt = map.latLngToContainerPoint([a.lat,a.lng]);
+
 
 
 
@@ -7856,7 +8370,9 @@ function relayout(){
 
 
 
+
       const mx = (sx + pt.x) / 2;
+
 
 
 
@@ -7886,7 +8402,9 @@ function relayout(){
 
 
 
+
       path.setAttribute("d", `M ${sx} ${cy} C ${mx} ${cy}, ${mx} ${pt.y}, ${pt.x} ${pt.y}`);
+
 
 
 
@@ -7916,7 +8434,9 @@ function relayout(){
 
 
 
+
       path.dataset.aid = a.id;
+
 
 
 
@@ -7946,7 +8466,9 @@ function relayout(){
 
 
 
+
     });
+
 
 
 
@@ -7976,7 +8498,10 @@ function relayout(){
 
 
 
+
 }
+
+
 
 
 
@@ -8021,6 +8546,7 @@ function relayout(){
 
 
 
+
   map.on(ev, ()=>{ cancelAnimationFrame(rafId); rafId = requestAnimationFrame(relayout); })
 
 
@@ -8036,7 +8562,9 @@ function relayout(){
 
 
 
+
 );
+
 
 
 
@@ -8081,7 +8609,10 @@ window.addEventListener("resize", relayout);
 
 
 
+
+
 /* ---------- ⑤ 高亮联动 ---------- */
+
 
 
 
@@ -8111,7 +8642,9 @@ function highlight(id, fly){
 
 
 
+
   document.querySelectorAll(".clue").forEach(e=>e.classList.remove("hot"));
+
 
 
 
@@ -8141,7 +8674,9 @@ function highlight(id, fly){
 
 
 
+
   wire.querySelectorAll("path").forEach(p=>p.classList.toggle("hot", p.dataset.aid==id));
+
 
 
 
@@ -8171,7 +8706,9 @@ function highlight(id, fly){
 
 
 
+
   if(!a) return;
+
 
 
 
@@ -8201,7 +8738,9 @@ function highlight(id, fly){
 
 
 
+
     map.flyTo([a.lat,a.lng], Math.max(map.getZoom(),12), {duration:.6});
+
 
 
 
@@ -8231,6 +8770,7 @@ function highlight(id, fly){
 
 
 
+
   }
 
 
@@ -8246,7 +8786,10 @@ function highlight(id, fly){
 
 
 
+
 }
+
+
 
 
 
@@ -8291,7 +8834,9 @@ function highlight(id, fly){
 
 
 
+
 /* WGS84 → GCJ-02（让 OSM / 路径服务的结果贴合高德底图） */
+
 
 
 
@@ -8321,7 +8866,9 @@ function wgs2gcj(lat, lng){
 
 
 
+
   const PI = Math.PI, a = 6378245.0, ee = 0.00669342162296594323;
+
 
 
 
@@ -8351,7 +8898,9 @@ function wgs2gcj(lat, lng){
 
 
 
+
   const dLat = (x, y)=>{
+
 
 
 
@@ -8381,7 +8930,9 @@ function wgs2gcj(lat, lng){
 
 
 
+
     r += (20*Math.sin(6*x*PI) + 20*Math.sin(2*x*PI)) * 2/3;
+
 
 
 
@@ -8411,7 +8962,9 @@ function wgs2gcj(lat, lng){
 
 
 
+
     r += (160*Math.sin(y/12*PI) + 320*Math.sin(y*PI/30)) * 2/3;
+
 
 
 
@@ -8441,7 +8994,9 @@ function wgs2gcj(lat, lng){
 
 
 
+
   };
+
 
 
 
@@ -8471,7 +9026,9 @@ function wgs2gcj(lat, lng){
 
 
 
+
     let r = 300 + x + 2*y + 0.1*x*x + 0.1*x*y + 0.1*Math.sqrt(Math.abs(x));
+
 
 
 
@@ -8501,7 +9058,9 @@ function wgs2gcj(lat, lng){
 
 
 
+
     r += (20*Math.sin(x*PI) + 40*Math.sin(x/3*PI)) * 2/3;
+
 
 
 
@@ -8531,7 +9090,9 @@ function wgs2gcj(lat, lng){
 
 
 
+
     return r;
+
 
 
 
@@ -8561,7 +9122,9 @@ function wgs2gcj(lat, lng){
 
 
 
+
   let dlat = dLat(lng-105, lat-35), dlng = dLng(lng-105, lat-35);
+
 
 
 
@@ -8591,7 +9154,9 @@ function wgs2gcj(lat, lng){
 
 
 
+
   let magic = Math.sin(radlat); magic = 1 - ee*magic*magic;
+
 
 
 
@@ -8621,7 +9186,9 @@ function wgs2gcj(lat, lng){
 
 
 
+
   dlat = (dlat*180) / ((a*(1-ee)) / (magic*sq) * PI);
+
 
 
 
@@ -8651,6 +9218,7 @@ function wgs2gcj(lat, lng){
 
 
 
+
   return [lat + dlat, lng + dlng];
 
 
@@ -8666,7 +9234,10 @@ function wgs2gcj(lat, lng){
 
 
 
+
 }
+
+
 
 
 
@@ -8711,7 +9282,9 @@ function wgs2gcj(lat, lng){
 
 
 
+
 function gcj2wgs(lat, lng){
+
 
 
 
@@ -8741,7 +9314,9 @@ function gcj2wgs(lat, lng){
 
 
 
+
   for(let i=0;i<3;i++){
+
 
 
 
@@ -8771,7 +9346,9 @@ function gcj2wgs(lat, lng){
 
 
 
+
     wlat += lat - g[0];
+
 
 
 
@@ -8801,7 +9378,9 @@ function gcj2wgs(lat, lng){
 
 
 
+
   }
+
 
 
 
@@ -8831,7 +9410,10 @@ function gcj2wgs(lat, lng){
 
 
 
+
 }
+
+
 
 
 
@@ -8876,7 +9458,9 @@ function gcj2wgs(lat, lng){
 
 
 
+
 async function geocode(place){
+
 
 
 
@@ -8906,7 +9490,9 @@ async function geocode(place){
 
 
 
+
     const url = "https://api.tianditu.gov.cn/geocoder?ds=" +
+
 
 
 
@@ -8936,7 +9522,9 @@ async function geocode(place){
 
 
 
+
     const res = await fetch(url).then(r=>r.json());
+
 
 
 
@@ -8966,7 +9554,9 @@ async function geocode(place){
 
 
 
+
     throw new Error("未找到该地点");
+
 
 
 
@@ -8996,7 +9586,9 @@ async function geocode(place){
 
 
 
+
   const url = "https://nominatim.openstreetmap.org/search?format=json&limit=1&accept-language=zh-CN&q=" +
+
 
 
 
@@ -9026,7 +9618,9 @@ async function geocode(place){
 
 
 
+
   const arr = await fetch(url, {headers:{Accept:"application/json"}}).then(r=>r.json());
+
 
 
 
@@ -9056,6 +9650,7 @@ async function geocode(place){
 
 
 
+
   return toMapLL(parseFloat(arr[0].lat), parseFloat(arr[0].lon));
 
 
@@ -9071,7 +9666,10 @@ async function geocode(place){
 
 
 
+
 }
+
+
 
 
 
@@ -9116,7 +9714,9 @@ async function geocode(place){
 
 
 
+
 function setOrigin(lat, lng, name){
+
 
 
 
@@ -9146,7 +9746,9 @@ function setOrigin(lat, lng, name){
 
 
 
+
   if(originLayer){ map.removeLayer(originLayer); }
+
 
 
 
@@ -9176,7 +9778,9 @@ function setOrigin(lat, lng, name){
 
 
 
+
     icon: L.divIcon({className:"", html:'<div class="origin-pin">🏠</div>', iconSize:[22,22], iconAnchor:[11,11]})
+
 
 
 
@@ -9206,7 +9810,9 @@ function setOrigin(lat, lng, name){
 
 
 
+
   const st = document.getElementById("originStatus");
+
 
 
 
@@ -9236,7 +9842,9 @@ function setOrigin(lat, lng, name){
 
 
 
+
   st.classList.add("ok");
+
 
 
 
@@ -9266,7 +9874,9 @@ function setOrigin(lat, lng, name){
 
 
 
+
   clearRoute();
+
 
 
 
@@ -9296,7 +9906,10 @@ function setOrigin(lat, lng, name){
 
 
 
+
 }
+
+
 
 
 
@@ -9341,7 +9954,9 @@ async function applyOrigin(){
 
 
 
+
   const v = document.getElementById("originInput").value.trim();
+
 
 
 
@@ -9371,7 +9986,9 @@ async function applyOrigin(){
 
 
 
+
   toast("正在定位「" + v + "」…");
+
 
 
 
@@ -9401,7 +10018,9 @@ async function applyOrigin(){
 
 
 
+
     const [lat,lng] = await geocode(v);
+
 
 
 
@@ -9431,7 +10050,9 @@ async function applyOrigin(){
 
 
 
+
     map.setView([lat,lng], Math.max(map.getZoom(), 12));
+
 
 
 
@@ -9461,7 +10082,9 @@ async function applyOrigin(){
 
 
 
+
   }catch(e){
+
 
 
 
@@ -9491,6 +10114,7 @@ async function applyOrigin(){
 
 
 
+
   }
 
 
@@ -9506,7 +10130,10 @@ async function applyOrigin(){
 
 
 
+
 }
+
+
 
 
 
@@ -9551,7 +10178,9 @@ function locateMe(){
 
 
 
+
   if(!navigator.geolocation) return toast("当前浏览器不支持定位");
+
 
 
 
@@ -9581,7 +10210,9 @@ function locateMe(){
 
 
 
+
   navigator.geolocation.getCurrentPosition(p=>{
+
 
 
 
@@ -9611,7 +10242,9 @@ function locateMe(){
 
 
 
+
     setOrigin(lat, lng, "我的当前位置");
+
 
 
 
@@ -9641,7 +10274,9 @@ function locateMe(){
 
 
 
+
     map.setView([lat,lng], Math.max(map.getZoom(), 13));
+
 
 
 
@@ -9671,7 +10306,9 @@ function locateMe(){
 
 
 
+
     toast("定位失败（" + (err.message || "权限被拒绝") + "），可直接输入住址");
+
 
 
 
@@ -9701,7 +10338,10 @@ function locateMe(){
 
 
 
+
 }
+
+
 
 
 
@@ -9746,7 +10386,9 @@ function locateMe(){
 
 
 
+
 const SPEED = { walk:4.8, bus:16, car:24 };   // km/h
+
 
 
 
@@ -9791,7 +10433,10 @@ const ROAD_FACTOR = 1.35;                     // 路网 / 直线
 
 
 
+
+
 function distanceKm(a, b){
+
 
 
 
@@ -9821,7 +10466,9 @@ function distanceKm(a, b){
 
 
 
+
   const dLat = toRad(b.lat - a.lat), dLng = toRad(b.lng - a.lng);
+
 
 
 
@@ -9851,7 +10498,9 @@ function distanceKm(a, b){
 
 
 
+
             Math.cos(toRad(a.lat)) * Math.cos(toRad(b.lat)) * Math.sin(dLng/2)**2;
+
 
 
 
@@ -9881,7 +10530,9 @@ function distanceKm(a, b){
 
 
 
+
 }
+
 
 
 
@@ -9911,7 +10562,9 @@ function fmtMin(m){
 
 
 
+
   m = Math.max(1, Math.round(m));
+
 
 
 
@@ -9941,7 +10594,9 @@ function fmtMin(m){
 
 
 
+
   const h = Math.floor(m/60), r = m % 60;
+
 
 
 
@@ -9971,7 +10626,9 @@ function fmtMin(m){
 
 
 
+
 }
+
 
 
 
@@ -10016,7 +10673,10 @@ function fmtKm(km){ return km < 1 ? Math.round(km*1000) + " 米" : km.toFixed(1)
 
 
 
+
+
 /* 高德 URI：真实路线 / 实时公交 */
+
 
 
 
@@ -10046,7 +10706,9 @@ function amapURL(a, mode){
 
 
 
+
   const [olat,olng] = toGcjLL(ORIGIN.lat, ORIGIN.lng);
+
 
 
 
@@ -10076,7 +10738,9 @@ function amapURL(a, mode){
 
 
 
+
   const from = `from=${olng},${olat},${encodeURIComponent(ORIGIN.name)}`;
+
 
 
 
@@ -10106,6 +10770,7 @@ function amapURL(a, mode){
 
 
 
+
   return `https://uri.amap.com/navigation?${from}&${to}&mode=${mode}&policy=1&src=dsh-cluewall&callnative=1`;
 
 
@@ -10121,7 +10786,10 @@ function amapURL(a, mode){
 
 
 
+
 }
+
+
 
 
 
@@ -10166,7 +10834,9 @@ function openTraffic(id, silent){
 
 
 
+
   const a = activities.find(x=>x.id==id);
+
 
 
 
@@ -10196,7 +10866,9 @@ function openTraffic(id, silent){
 
 
 
+
   if(!ORIGIN){
+
 
 
 
@@ -10226,7 +10898,9 @@ function openTraffic(id, silent){
 
 
 
+
       toast("请先在顶部设置「出发地」");
+
 
 
 
@@ -10256,7 +10930,9 @@ function openTraffic(id, silent){
 
 
 
+
     }
+
 
 
 
@@ -10286,7 +10962,9 @@ function openTraffic(id, silent){
 
 
 
+
   }
+
 
 
 
@@ -10331,7 +11009,10 @@ function openTraffic(id, silent){
 
 
 
+
+
   const straight = distanceKm(ORIGIN, a);
+
 
 
 
@@ -10361,7 +11042,9 @@ function openTraffic(id, silent){
 
 
 
+
   const walk = road / SPEED.walk * 60;
+
 
 
 
@@ -10391,7 +11074,9 @@ function openTraffic(id, silent){
 
 
 
+
   const car  = road / SPEED.car * 60 + 3;
+
 
 
 
@@ -10436,7 +11121,10 @@ function openTraffic(id, silent){
 
 
 
+
+
   document.getElementById("tmTitle").textContent = "🚦 " + a.name;
+
 
 
 
@@ -10466,7 +11154,9 @@ function openTraffic(id, silent){
 
 
 
+
     `<b>${ORIGIN.name}</b> → <b>${a.date} ${a.time}</b><br>` +
+
 
 
 
@@ -10511,7 +11201,10 @@ function openTraffic(id, silent){
 
 
 
+
+
   const rows = [];
+
 
 
 
@@ -10541,7 +11234,9 @@ function openTraffic(id, silent){
 
 
 
+
     rows.push(modeRow("🚶","步行", fmtMin(walk), `${fmtKm(road)} · 按 4.8 km/h 估算`, amapURL(a,"walk")));
+
 
 
 
@@ -10571,7 +11266,9 @@ function openTraffic(id, silent){
 
 
 
+
   rows.push(modeRow("🚌","公交 / 地铁", fmtMin(bus),
+
 
 
 
@@ -10601,7 +11298,9 @@ function openTraffic(id, silent){
 
 
 
+
   rows.push(modeRow("🚗","开车 / 打车", fmtMin(car),
+
 
 
 
@@ -10646,7 +11345,10 @@ function openTraffic(id, silent){
 
 
 
+
+
   document.getElementById("tmBody").innerHTML = rows.join("");
+
 
 
 
@@ -10676,6 +11378,7 @@ function openTraffic(id, silent){
 
 
 
+
   clearRoute();
 
 
@@ -10691,7 +11394,10 @@ function openTraffic(id, silent){
 
 
 
+
 }
+
+
 
 
 
@@ -10736,7 +11442,9 @@ function modeRow(ico, name, time, desc, url){
 
 
 
+
   return `<div class="mode">
+
 
 
 
@@ -10766,7 +11474,9 @@ function modeRow(ico, name, time, desc, url){
 
 
 
+
     <div class="mode-d">${desc}</div>
+
 
 
 
@@ -10796,6 +11506,7 @@ function modeRow(ico, name, time, desc, url){
 
 
 
+
   </div>`;
 
 
@@ -10811,7 +11522,10 @@ function modeRow(ico, name, time, desc, url){
 
 
 
+
 }
+
+
 
 
 
@@ -10871,7 +11585,10 @@ function closeTraffic(){ document.getElementById("tmodal").classList.remove("on"
 
 
 
+
+
 /* 真实路网路线：OSRM 公共实例（免密钥，失败则保持估算） */
+
 
 
 
@@ -10901,7 +11618,9 @@ async function fetchRoute(a, profile){
 
 
 
+
   const [olat,olng] = fromMapLL(ORIGIN.lat, ORIGIN.lng);
+
 
 
 
@@ -10931,7 +11650,9 @@ async function fetchRoute(a, profile){
 
 
 
+
   const base = profile === "foot"
+
 
 
 
@@ -10961,7 +11682,9 @@ async function fetchRoute(a, profile){
 
 
 
+
     : "https://routing.openstreetmap.de/routed-car/route/v1/driving/";
+
 
 
 
@@ -10991,7 +11714,9 @@ async function fetchRoute(a, profile){
 
 
 
+
   const opt = (typeof AbortSignal !== "undefined" && AbortSignal.timeout)
+
 
 
 
@@ -11021,7 +11746,9 @@ async function fetchRoute(a, profile){
 
 
 
+
   const r = await fetch(url, opt).then(x=>x.json());
+
 
 
 
@@ -11051,6 +11778,7 @@ async function fetchRoute(a, profile){
 
 
 
+
   return r.routes[0];
 
 
@@ -11066,7 +11794,10 @@ async function fetchRoute(a, profile){
 
 
 
+
 }
+
+
 
 
 
@@ -11111,7 +11842,9 @@ let lastRoute = null;
 
 
 
+
 async function drawRoute(){
+
 
 
 
@@ -11141,7 +11874,9 @@ async function drawRoute(){
 
 
 
+
   const a = trafficTarget;
+
 
 
 
@@ -11171,7 +11906,9 @@ async function drawRoute(){
 
 
 
+
   try{
+
 
 
 
@@ -11201,7 +11938,9 @@ async function drawRoute(){
 
 
 
+
     const pts = lastRoute.geometry.coordinates.map(([lng,lat])=>toMapLL(lat,lng));
+
 
 
 
@@ -11231,7 +11970,9 @@ async function drawRoute(){
 
 
 
+
     routeLayer = L.layerGroup([
+
 
 
 
@@ -11261,7 +12002,9 @@ async function drawRoute(){
 
 
 
+
       L.polyline(pts, {color:"#8ec5ff", weight:2, opacity:.9, dashArray:"8 8"})
+
 
 
 
@@ -11291,7 +12034,9 @@ async function drawRoute(){
 
 
 
+
     map.fitBounds(routeLayer.getLayers()[0].getBounds(), {padding:[60,60]});
+
 
 
 
@@ -11321,7 +12066,9 @@ async function drawRoute(){
 
 
 
+
     const min = Math.round(lastRoute.duration/60);
+
 
 
 
@@ -11351,7 +12098,9 @@ async function drawRoute(){
 
 
 
+
   }catch(e){
+
 
 
 
@@ -11381,6 +12130,7 @@ async function drawRoute(){
 
 
 
+
   }
 
 
@@ -11396,7 +12146,10 @@ async function drawRoute(){
 
 
 
+
 }
+
+
 
 
 
@@ -11441,7 +12194,9 @@ function clearRoute(){
 
 
 
+
   if(routeLayer){ map.removeLayer(routeLayer); routeLayer = null; }
+
 
 
 
@@ -11471,7 +12226,10 @@ function clearRoute(){
 
 
 
+
 }
+
+
 
 
 
@@ -11516,7 +12274,9 @@ function clearRoute(){
 
 
 
+
 function switchTab(i){
+
 
 
 
@@ -11546,6 +12306,7 @@ function switchTab(i){
 
 
 
+
   document.querySelectorAll(".tab-nav button").forEach((b,n)=>b.classList.toggle("active",n===i));
 
 
@@ -11561,7 +12322,9 @@ function switchTab(i){
 
 
 
+
 }
+
 
 
 
@@ -11591,7 +12354,9 @@ function infoLine(a){
 
 
 
+
   const l = a.links.filter(x=>x.url.startsWith("http"))[0];
+
 
 
 
@@ -11621,7 +12386,9 @@ function infoLine(a){
 
 
 
+
          (l ? ` · <a href="${l.url}" target="_blank" rel="noopener">报名入口 ↗</a>` : "");
+
 
 
 
@@ -11651,7 +12418,9 @@ function infoLine(a){
 
 
 
+
 function renderTabs(){
+
 
 
 
@@ -11681,7 +12450,9 @@ function renderTabs(){
 
 
 
+
   const done = Object.keys(state.checkin).length;
+
 
 
 
@@ -11711,7 +12482,9 @@ function renderTabs(){
 
 
 
+
     ? `<p style="color:#8aa0b8;font-size:12px;margin-bottom:10px">已打卡 ${done} 场 ｜ 共 ${week.length} 场可打卡活动</p>` +
+
 
 
 
@@ -11741,7 +12514,9 @@ function renderTabs(){
 
 
 
+
       <div class="item">
+
 
 
 
@@ -11771,7 +12546,9 @@ function renderTabs(){
 
 
 
+
           <div class="t">【${TAG[a.type]}】${a.name}</div>
+
 
 
 
@@ -11801,7 +12578,9 @@ function renderTabs(){
 
 
 
+
         </div>
+
 
 
 
@@ -11831,7 +12610,9 @@ function renderTabs(){
 
 
 
+
       </div>`).join("")
+
 
 
 
@@ -11876,7 +12657,10 @@ function renderTabs(){
 
 
 
+
+
   document.getElementById("tab1").innerHTML =
+
 
 
 
@@ -11906,7 +12690,9 @@ function renderTabs(){
 
 
 
+
        <input id="shareInput" placeholder="写下这次活动的收获…" onkeydown="if(event.key==='Enter')postShare()">
+
 
 
 
@@ -11936,7 +12722,9 @@ function renderTabs(){
 
 
 
+
      </div>` +
+
 
 
 
@@ -11966,6 +12754,7 @@ function renderTabs(){
 
 
 
+
       <div class="item"><span>${s.text}</span>
 
 
@@ -11981,7 +12770,9 @@ function renderTabs(){
 
 
 
+
         <button class="pts" onclick="likeShare(${i})">👍 ${s.likes}</button></div>`).join("") ||
+
 
 
 
@@ -12026,7 +12817,10 @@ function renderTabs(){
 
 
 
+
+
   const shop = activities.filter(a=>a.type==="workshop");
+
 
 
 
@@ -12056,7 +12850,9 @@ function renderTabs(){
 
 
 
+
     ? shop.map(a=>`
+
 
 
 
@@ -12086,7 +12882,9 @@ function renderTabs(){
 
 
 
+
         <div>
+
 
 
 
@@ -12116,7 +12914,9 @@ function renderTabs(){
 
 
 
+
           <div class="s">${a.date} ${a.time} · 时长 ${a.duration} · 📍${a.place} · 💰 ${a.fee}</div>
+
 
 
 
@@ -12146,7 +12946,9 @@ function renderTabs(){
 
 
 
+
         <button class="pts" onclick="openTraffic('${a.id}')">查询交通</button>
+
 
 
 
@@ -12176,6 +12978,7 @@ function renderTabs(){
 
 
 
+
     : "<p class='empty'>本周暂无实践工坊</p>";
 
 
@@ -12191,7 +12994,9 @@ function renderTabs(){
 
 
 
+
 }
+
 
 
 
@@ -12221,7 +13026,9 @@ function checkin(id){ state.checkin[id]=true; renderTabs(); }
 
 
 
+
 function likeShare(i){ state.shares[i].likes++; renderTabs(); }
+
 
 
 
@@ -12251,7 +13058,9 @@ function postShare(){
 
 
 
+
   const el = document.getElementById("shareInput");
+
 
 
 
@@ -12281,7 +13090,9 @@ function postShare(){
 
 
 
+
   if(!text) return;
+
 
 
 
@@ -12311,6 +13122,7 @@ function postShare(){
 
 
 
+
   renderTabs();
 
 
@@ -12326,7 +13138,10 @@ function postShare(){
 
 
 
+
 }
+
+
 
 
 
@@ -12371,7 +13186,9 @@ function postShare(){
 
 
 
+
 function toast(msg){
+
 
 
 
@@ -12401,7 +13218,9 @@ function toast(msg){
 
 
 
+
   t.textContent = msg; t.classList.add("on");
+
 
 
 
@@ -12431,6 +13250,7 @@ function toast(msg){
 
 
 
+
   toast.timer = setTimeout(()=>t.classList.remove("on"), 2600);
 
 
@@ -12446,7 +13266,9 @@ function toast(msg){
 
 
 
+
 }
+
 
 
 
@@ -12476,7 +13298,9 @@ async function copyText(text){
 
 
 
+
   try{
+
 
 
 
@@ -12506,7 +13330,9 @@ async function copyText(text){
 
 
 
+
     toast("已复制：" + text);
+
 
 
 
@@ -12536,7 +13362,9 @@ async function copyText(text){
 
 
 
+
     toast("请手动复制：" + text);
+
 
 
 
@@ -12566,7 +13394,10 @@ async function copyText(text){
 
 
 
+
 }
+
+
 
 
 
@@ -12611,7 +13442,9 @@ async function copyText(text){
 
 
 
+
 const SHARE_TITLE = "志远行 · 北京共学活动地图";
+
 
 
 
@@ -12641,7 +13474,9 @@ const SHARE_TITLE = "志远行 · 北京共学活动地图";
 
 
 
+
 function fmtDate(d){ const p = String(d).split("-"); return p[1] ? p[0] + "." + p[1] : String(d); }
+
 
 
 
@@ -12671,7 +13506,9 @@ function dateRange(){
 
 
 
+
   const ds = [...new Set(activities.map(a=>a.date).filter(Boolean))].sort();
+
 
 
 
@@ -12701,7 +13538,9 @@ function dateRange(){
 
 
 
+
   const a = fmtDate(ds[0]), b = fmtDate(ds[ds.length-1]);
+
 
 
 
@@ -12731,7 +13570,9 @@ function dateRange(){
 
 
 
+
 }
+
 
 
 
@@ -12761,6 +13602,7 @@ function weekLine(){
 
 
 
+
   return `${dateRange()} ｜ 公益 / 探索 / 工坊 ${activities.length} 场活动`;
 
 
@@ -12776,7 +13618,9 @@ function weekLine(){
 
 
 
+
 }
+
 
 
 
@@ -12806,7 +13650,9 @@ function shareDesc(){
 
 
 
+
   const n = activities.length;
+
 
 
 
@@ -12836,6 +13682,7 @@ function shareDesc(){
 
 
 
+
   return `${dateRange()} 北京 ${n} 场活动${first ? "：首场 " + first : ""}，时间 / 收费 / 报名入口见图`;
 
 
@@ -12851,7 +13698,9 @@ function shareDesc(){
 
 
 
+
 }
+
 
 
 
@@ -12881,7 +13730,9 @@ function syncHead(){
 
 
 
+
   const t = document.getElementById("stageTitle");
+
 
 
 
@@ -12911,7 +13762,9 @@ function syncHead(){
 
 
 
+
   document.title = dateRange() + " · 志远行共学活动地图";
+
 
 
 
@@ -12941,7 +13794,9 @@ function syncHead(){
 
 
 
+
 syncHead();
+
 
 
 
@@ -12986,7 +13841,10 @@ const FONT_SC = "'PingFang SC','Microsoft YaHei',sans-serif";
 
 
 
+
+
 const COVER   = {W:1080, H:1350};
+
 
 
 
@@ -13016,7 +13874,9 @@ const MAP_BOX = {x:56, y:236, w:968, h:776};
 
 
 
+
 const GEO     = {lat0:39.72, lat1:40.10, lng0:116.24, lng1:116.58};
+
 
 
 
@@ -13046,7 +13906,9 @@ const COVER_MAX_CARDS = 4;
 
 
 
+
 function buildCardBoxes(list){
+
 
 
 
@@ -13076,7 +13938,9 @@ function buildCardBoxes(list){
 
 
 
+
   const boxes = [];
+
 
 
 
@@ -13106,7 +13970,9 @@ function buildCardBoxes(list){
 
 
 
+
   const rows = Math.ceil(shown / 2);
+
 
 
 
@@ -13136,7 +14002,9 @@ function buildCardBoxes(list){
 
 
 
+
   const y0 = MAP_BOX.y + (MAP_BOX.h - totalH) / 2 + 6;
+
 
 
 
@@ -13166,7 +14034,9 @@ function buildCardBoxes(list){
 
 
 
+
     const r = Math.floor(i/2), isLeft = i % 2 === 0;
+
 
 
 
@@ -13196,7 +14066,9 @@ function buildCardBoxes(list){
 
 
 
+
     boxes.push({x, y: y0 + r*(h+gapY), w:326, h, act:list[i]});
+
 
 
 
@@ -13226,6 +14098,7 @@ function buildCardBoxes(list){
 
 
 
+
   return boxes;
 
 
@@ -13241,7 +14114,10 @@ function buildCardBoxes(list){
 
 
 
+
 }
+
+
 
 
 
@@ -13301,7 +14177,10 @@ let shareCanvas = null, shareSeq = 0, lastQR = "";
 
 
 
+
+
 /* --- 弹窗骨架 --- */
+
 
 
 
@@ -13331,7 +14210,9 @@ let shareCanvas = null, shareSeq = 0, lastQR = "";
 
 
 
+
   const el = document.createElement("div");
+
 
 
 
@@ -13361,7 +14242,9 @@ let shareCanvas = null, shareSeq = 0, lastQR = "";
 
 
 
+
   el.className = "smodal";
+
 
 
 
@@ -13391,7 +14274,9 @@ let shareCanvas = null, shareSeq = 0, lastQR = "";
 
 
 
+
     <div class="scard">
+
 
 
 
@@ -13421,7 +14306,9 @@ let shareCanvas = null, shareSeq = 0, lastQR = "";
 
 
 
+
       <h3>📤 分享到微信</h3>
+
 
 
 
@@ -13451,7 +14338,9 @@ let shareCanvas = null, shareSeq = 0, lastQR = "";
 
 
 
+
         封面按当前活动和真实经纬度画出来，可保存发朋友圈、做公众号封面或群卡片图。</p>
+
 
 
 
@@ -13481,7 +14370,9 @@ let shareCanvas = null, shareSeq = 0, lastQR = "";
 
 
 
+
         <div class="wxs-head"><span class="wxs-av">志</span><span>志远行</span></div>
+
 
 
 
@@ -13511,7 +14402,9 @@ let shareCanvas = null, shareSeq = 0, lastQR = "";
 
 
 
+
         <img id="sThumb" class="wxs-thumb" alt="微信卡片缩略图">
+
 
 
 
@@ -13541,7 +14434,9 @@ let shareCanvas = null, shareSeq = 0, lastQR = "";
 
 
 
+
       </div>
+
 
 
 
@@ -13571,7 +14466,9 @@ let shareCanvas = null, shareSeq = 0, lastQR = "";
 
 
 
+
       <img id="sPreview" class="sprev" alt="封面预览">
+
 
 
 
@@ -13601,7 +14498,9 @@ let shareCanvas = null, shareSeq = 0, lastQR = "";
 
 
 
+
       <input id="sLink" placeholder="https://…（不填也能出图，只是没有二维码）" onchange="renderShare()">
+
 
 
 
@@ -13631,7 +14530,9 @@ let shareCanvas = null, shareSeq = 0, lastQR = "";
 
 
 
+
       <div class="sbtns">
+
 
 
 
@@ -13661,7 +14562,9 @@ let shareCanvas = null, shareSeq = 0, lastQR = "";
 
 
 
+
         <button onclick="copyShareText()">📋 复制分享文案</button>
+
 
 
 
@@ -13691,7 +14594,9 @@ let shareCanvas = null, shareSeq = 0, lastQR = "";
 
 
 
+
         <button class="ghost2" onclick="renderShare()">↻ 重新生成</button>
+
 
 
 
@@ -13721,7 +14626,9 @@ let shareCanvas = null, shareSeq = 0, lastQR = "";
 
 
 
+
     </div>`;
+
 
 
 
@@ -13751,7 +14658,9 @@ let shareCanvas = null, shareSeq = 0, lastQR = "";
 
 
 
+
   document.body.appendChild(el);
+
 
 
 
@@ -13796,7 +14705,10 @@ let shareCanvas = null, shareSeq = 0, lastQR = "";
 
 
 
+
+
 function openShare(){
+
 
 
 
@@ -13826,7 +14738,9 @@ function openShare(){
 
 
 
+
   const inp = document.getElementById("sLink");
+
 
 
 
@@ -13856,6 +14770,7 @@ function openShare(){
 
 
 
+
   renderShare();
 
 
@@ -13871,7 +14786,9 @@ function openShare(){
 
 
 
+
 }
+
 
 
 
@@ -13916,7 +14833,10 @@ function closeShare(){ document.getElementById("smodal").classList.remove("on");
 
 
 
+
+
 async function renderShare(){
+
 
 
 
@@ -13946,7 +14866,9 @@ async function renderShare(){
 
 
 
+
   const link = (document.getElementById("sLink").value || "").trim();
+
 
 
 
@@ -13976,7 +14898,9 @@ async function renderShare(){
 
 
 
+
   const tip = document.getElementById("sLinkTip");
+
 
 
 
@@ -14006,6 +14930,7 @@ async function renderShare(){
 
 
 
+
     ? "✓ 二维码指向该链接，扫码或点开就能看到这张活动地图"
 
 
@@ -14021,7 +14946,9 @@ async function renderShare(){
 
 
 
+
     : "本地文件（file://）别人打不开：先部署到线上（公众号菜单 / 静态托管 / 内网），再把网址填进来生成二维码";
+
 
 
 
@@ -14066,7 +14993,10 @@ async function renderShare(){
 
 
 
+
+
   const cv = await buildCover(isWeb ? link : "");
+
 
 
 
@@ -14096,7 +15026,9 @@ async function renderShare(){
 
 
 
+
   shareCanvas = cv;
+
 
 
 
@@ -14126,7 +15058,9 @@ async function renderShare(){
 
 
 
+
   document.getElementById("sPreview").src = url;
+
 
 
 
@@ -14156,7 +15090,10 @@ async function renderShare(){
 
 
 
+
 }
+
+
 
 
 
@@ -14201,7 +15138,9 @@ async function renderShare(){
 
 
 
+
 function rr(g,x,y,w,h,r){
+
 
 
 
@@ -14231,7 +15170,9 @@ function rr(g,x,y,w,h,r){
 
 
 
+
   g.moveTo(x+r,y);
+
 
 
 
@@ -14261,7 +15202,9 @@ function rr(g,x,y,w,h,r){
 
 
 
+
   g.arcTo(x+w,y+h,x,y+h,r);
+
 
 
 
@@ -14291,7 +15234,9 @@ function rr(g,x,y,w,h,r){
 
 
 
+
   g.arcTo(x,y,x+w,y,r);
+
 
 
 
@@ -14321,7 +15266,9 @@ function rr(g,x,y,w,h,r){
 
 
 
+
 }
+
 
 
 
@@ -14351,7 +15298,9 @@ function ellip(g, text, maxW){
 
 
 
+
   if(g.measureText(text).width <= maxW) return text;
+
 
 
 
@@ -14381,7 +15330,9 @@ function ellip(g, text, maxW){
 
 
 
+
   while(t.length > 1 && g.measureText(t + "…").width > maxW) t = t.slice(0,-1);
+
 
 
 
@@ -14411,7 +15362,9 @@ function ellip(g, text, maxW){
 
 
 
+
 }
+
 
 
 
@@ -14441,7 +15394,9 @@ function tokenize(text){
 
 
 
+
   const out = [];
+
 
 
 
@@ -14471,7 +15426,9 @@ function tokenize(text){
 
 
 
+
   let m;
+
 
 
 
@@ -14501,7 +15458,9 @@ function tokenize(text){
 
 
 
+
     out.push(/^\s+$/.test(m[0]) ? " " : m[0]);
+
 
 
 
@@ -14531,7 +15490,9 @@ function tokenize(text){
 
 
 
+
   return out;
+
 
 
 
@@ -14561,7 +15522,9 @@ function tokenize(text){
 
 
 
+
 function wrapText(g, text, maxW, maxLines){
+
 
 
 
@@ -14591,7 +15554,9 @@ function wrapText(g, text, maxW, maxLines){
 
 
 
+
   let cur = "";
+
 
 
 
@@ -14621,7 +15586,9 @@ function wrapText(g, text, maxW, maxLines){
 
 
 
+
     const tok = toks[i];
+
 
 
 
@@ -14651,7 +15618,10 @@ function wrapText(g, text, maxW, maxLines){
 
 
 
+
     if(g.measureText(cur + tok).width <= maxW){ cur += tok; continue; }
+
+
 
 
 
@@ -14711,7 +15681,10 @@ function wrapText(g, text, maxW, maxLines){
 
 
 
+
+
     if(cur === ""){                       // 单个词块就超宽 → 硬切
+
 
 
 
@@ -14741,7 +15714,9 @@ function wrapText(g, text, maxW, maxLines){
 
 
 
+
       for(const ch of tok){
+
 
 
 
@@ -14771,7 +15746,9 @@ function wrapText(g, text, maxW, maxLines){
 
 
 
+
         else { lines.push(piece); piece = ch; }
+
 
 
 
@@ -14801,7 +15778,9 @@ function wrapText(g, text, maxW, maxLines){
 
 
 
+
       cur = piece;
+
 
 
 
@@ -14831,7 +15810,10 @@ function wrapText(g, text, maxW, maxLines){
 
 
 
+
     }
+
+
 
 
 
@@ -14876,7 +15858,9 @@ function wrapText(g, text, maxW, maxLines){
 
 
 
+
     cur = tok;
+
 
 
 
@@ -14906,7 +15890,9 @@ function wrapText(g, text, maxW, maxLines){
 
 
 
+
       const rest = (cur + toks.slice(i+1).join("")).replace(/\s+/g," ").trim();
+
 
 
 
@@ -14936,7 +15922,9 @@ function wrapText(g, text, maxW, maxLines){
 
 
 
+
       while(last && g.measureText(last + "…").width > maxW) last = last.slice(0,-1);
+
 
 
 
@@ -14966,7 +15954,9 @@ function wrapText(g, text, maxW, maxLines){
 
 
 
+
       return lines;
+
 
 
 
@@ -14996,7 +15986,9 @@ function wrapText(g, text, maxW, maxLines){
 
 
 
+
   }
+
 
 
 
@@ -15026,6 +16018,7 @@ function wrapText(g, text, maxW, maxLines){
 
 
 
+
   return lines;
 
 
@@ -15041,7 +16034,9 @@ function wrapText(g, text, maxW, maxLines){
 
 
 
+
 }
+
 
 
 
@@ -15071,7 +16066,9 @@ function proj(lat, lng){
 
 
 
+
   const pad = 54;
+
 
 
 
@@ -15101,7 +16098,9 @@ function proj(lat, lng){
 
 
 
+
   const y = MAP_BOX.y + pad + (GEO.lat1-lat)/(GEO.lat1-GEO.lat0) * (MAP_BOX.h-2*pad);
+
 
 
 
@@ -15131,7 +16130,9 @@ function proj(lat, lng){
 
 
 
+
 }
+
 
 
 
@@ -15161,7 +16162,9 @@ function cardAnchor(card, dot){
 
 
 
+
   const cx = card.x + card.w/2, cy = card.y + card.h/2;
+
 
 
 
@@ -15191,7 +16194,9 @@ function cardAnchor(card, dot){
 
 
 
+
   const L = Math.hypot(dx,dy) || 1;
+
 
 
 
@@ -15221,7 +16226,9 @@ function cardAnchor(card, dot){
 
 
 
+
     {p:[card.x+card.w, cy], v:[1,0]},
+
 
 
 
@@ -15251,7 +16258,9 @@ function cardAnchor(card, dot){
 
 
 
+
     {p:[cx, card.y],        v:[0,-1]},
+
 
 
 
@@ -15281,7 +16290,9 @@ function cardAnchor(card, dot){
 
 
 
+
   ];
+
 
 
 
@@ -15311,7 +16322,9 @@ function cardAnchor(card, dot){
 
 
 
+
   for(const c of cands){
+
 
 
 
@@ -15341,7 +16354,9 @@ function cardAnchor(card, dot){
 
 
 
+
     if(s > bs){ bs = s; best = c; }
+
 
 
 
@@ -15371,6 +16386,7 @@ function cardAnchor(card, dot){
 
 
 
+
   return best.p;
 
 
@@ -15386,7 +16402,10 @@ function cardAnchor(card, dot){
 
 
 
+
 }
+
+
 
 
 
@@ -15431,7 +16450,9 @@ function cardAnchor(card, dot){
 
 
 
+
 function drawMapBase(g){
+
 
 
 
@@ -15461,6 +16482,7 @@ function drawMapBase(g){
 
 
 
+
   g.strokeStyle = "rgba(168,148,118,.20)"; g.lineWidth = 1;
 
 
@@ -15476,7 +16498,9 @@ function drawMapBase(g){
 
 
 
+
   for(let gx=x; gx<=x+w; gx+=64){ g.beginPath(); g.moveTo(gx,y); g.lineTo(gx,y+h); g.stroke(); }
+
 
 
 
@@ -15521,7 +16545,10 @@ function drawMapBase(g){
 
 
 
+
+
   const [cx,cy] = proj(39.9042,116.4074);
+
 
 
 
@@ -15551,7 +16578,9 @@ function drawMapBase(g){
 
 
 
+
   [95,150,215].forEach(r=>{
+
 
 
 
@@ -15581,7 +16610,9 @@ function drawMapBase(g){
 
 
 
+
   });
+
 
 
 
@@ -15611,7 +16642,9 @@ function drawMapBase(g){
 
 
 
+
   for(let a=0;a<8;a++){
+
 
 
 
@@ -15641,7 +16674,9 @@ function drawMapBase(g){
 
 
 
+
     g.beginPath(); g.moveTo(cx,cy);
+
 
 
 
@@ -15671,7 +16706,10 @@ function drawMapBase(g){
 
 
 
+
   }
+
+
 
 
 
@@ -15716,7 +16754,9 @@ function drawMapBase(g){
 
 
 
+
   g.font = `400 20px ${FONT_SC}`;
+
 
 
 
@@ -15746,7 +16786,9 @@ function drawMapBase(g){
 
 
 
+
   g.fillText("海淀", 128, 600);
+
 
 
 
@@ -15776,6 +16818,7 @@ function drawMapBase(g){
 
 
 
+
   g.fillText("亦庄", 862, 806);
 
 
@@ -15791,7 +16834,9 @@ function drawMapBase(g){
 
 
 
+
 }
+
 
 
 
@@ -15821,7 +16866,9 @@ function drawConnector(g, card, dot, color){
 
 
 
+
   const [ax,ay] = cardAnchor(card, dot);
+
 
 
 
@@ -15851,7 +16898,9 @@ function drawConnector(g, card, dot, color){
 
 
 
+
   g.save();
+
 
 
 
@@ -15881,7 +16930,9 @@ function drawConnector(g, card, dot, color){
 
 
 
+
   g.beginPath(); g.moveTo(ax,ay); g.quadraticCurveTo(mx, ay, dot[0], dot[1]); g.stroke();
+
 
 
 
@@ -15911,7 +16962,9 @@ function drawConnector(g, card, dot, color){
 
 
 
+
 }
+
 
 
 
@@ -15941,7 +16994,9 @@ function fitTitle(g, text, maxW, maxLines){
 
 
 
+
   for(const size of [22,21,20,19,18,17]){
+
 
 
 
@@ -15971,7 +17026,9 @@ function fitTitle(g, text, maxW, maxLines){
 
 
 
+
     const lines = wrapText(g, text, maxW, maxLines);
+
 
 
 
@@ -16001,7 +17058,9 @@ function fitTitle(g, text, maxW, maxLines){
 
 
 
+
     const orphan = lines.length > 1 && g.measureText(last).width < maxW * 0.35;
+
 
 
 
@@ -16031,7 +17090,9 @@ function fitTitle(g, text, maxW, maxLines){
 
 
 
+
   }
+
 
 
 
@@ -16061,7 +17122,9 @@ function fitTitle(g, text, maxW, maxLines){
 
 
 
+
   return {size:17, lines: wrapText(g, text, maxW, maxLines)};
+
 
 
 
@@ -16091,6 +17154,7 @@ function fitTitle(g, text, maxW, maxLines){
 
 
 
+
 function drawCard(g, card, a){
 
 
@@ -16106,7 +17170,9 @@ function drawCard(g, card, a){
 
 
 
+
   const c = COLORS[a.type], note = NOTE[a.type];
+
 
 
 
@@ -16151,7 +17217,10 @@ function drawCard(g, card, a){
 
 
 
+
+
   g.save();
+
 
 
 
@@ -16181,7 +17250,9 @@ function drawCard(g, card, a){
 
 
 
+
   rr(g, card.x, card.y, card.w, card.h, 10);
+
 
 
 
@@ -16211,7 +17282,10 @@ function drawCard(g, card, a){
 
 
 
+
   g.restore();
+
+
 
 
 
@@ -16256,7 +17330,9 @@ function drawCard(g, card, a){
 
 
 
+
   rr(g, card.x, card.y, card.w, card.h, 10); g.clip();
+
 
 
 
@@ -16286,7 +17362,10 @@ function drawCard(g, card, a){
 
 
 
+
   g.restore();
+
+
 
 
 
@@ -16331,7 +17410,9 @@ function drawCard(g, card, a){
 
 
 
+
   g.save();
+
 
 
 
@@ -16361,6 +17442,7 @@ function drawCard(g, card, a){
 
 
 
+
   g.fillStyle = "rgba(255,255,255,.62)"; g.fillRect(-44,-9,88,18);
 
 
@@ -16376,7 +17458,10 @@ function drawCard(g, card, a){
 
 
 
+
   g.restore();
+
+
 
 
 
@@ -16421,7 +17506,9 @@ function drawCard(g, card, a){
 
 
 
+
   g.font = `700 16px ${FONT_SC}`;
+
 
 
 
@@ -16451,6 +17538,7 @@ function drawCard(g, card, a){
 
 
 
+
   const tw = g.measureText(tag).width + 20;
 
 
@@ -16466,7 +17554,9 @@ function drawCard(g, card, a){
 
 
 
+
   rr(g, px, card.y+18, tw, 24, 12); g.fillStyle = c; g.fill();
+
 
 
 
@@ -16511,7 +17601,10 @@ function drawCard(g, card, a){
 
 
 
+
+
   // 报名平台
+
 
 
 
@@ -16541,7 +17634,9 @@ function drawCard(g, card, a){
 
 
 
+
   const src = ellip(g, (a.links[0] && a.links[0].label) || "", 120);
+
 
 
 
@@ -16571,6 +17666,7 @@ function drawCard(g, card, a){
 
 
 
+
   rr(g, card.x+card.w-26-sw, card.y+18, sw, 24, 12);
 
 
@@ -16586,7 +17682,9 @@ function drawCard(g, card, a){
 
 
 
+
   g.fillStyle = "rgba(255,255,255,.75)"; g.fill();
+
 
 
 
@@ -16631,7 +17729,10 @@ function drawCard(g, card, a){
 
 
 
+
+
   // 标题（自动缩字号，避免最后一行只剩一两个字）
+
 
 
 
@@ -16661,7 +17762,9 @@ function drawCard(g, card, a){
 
 
 
+
   g.fillStyle = "#332a24";
+
 
 
 
@@ -16691,7 +17794,9 @@ function drawCard(g, card, a){
 
 
 
+
   const lineH = Math.round(fit.size * 1.28);
+
 
 
 
@@ -16736,7 +17841,10 @@ function drawCard(g, card, a){
 
 
 
+
+
   // 信息行（过长的自动折到第二行）
+
 
 
 
@@ -16766,7 +17874,9 @@ function drawCard(g, card, a){
 
 
 
+
   g.fillStyle = "#4a3f35";
+
 
 
 
@@ -16796,7 +17906,9 @@ function drawCard(g, card, a){
 
 
 
+
     a.date + " " + a.time,
+
 
 
 
@@ -16826,7 +17938,9 @@ function drawCard(g, card, a){
 
 
 
+
     "收费 " + a.fee
+
 
 
 
@@ -16856,7 +17970,9 @@ function drawCard(g, card, a){
 
 
 
+
   let ry = card.y + 54 + fit.lines.length*lineH + 8;
+
 
 
 
@@ -16886,7 +18002,9 @@ function drawCard(g, card, a){
 
 
 
+
     wrapText(g, t, innerW, 2).forEach(ln=>{
+
 
 
 
@@ -16916,7 +18034,9 @@ function drawCard(g, card, a){
 
 
 
+
       ry += 26;
+
 
 
 
@@ -16946,6 +18066,7 @@ function drawCard(g, card, a){
 
 
 
+
   });
 
 
@@ -16961,7 +18082,10 @@ function drawCard(g, card, a){
 
 
 
+
 }
+
+
 
 
 
@@ -17006,7 +18130,9 @@ async function qrImage(text){
 
 
 
+
   return new Promise(res=>{
+
 
 
 
@@ -17036,7 +18162,9 @@ async function qrImage(text){
 
 
 
+
     try{
+
 
 
 
@@ -17066,7 +18194,9 @@ async function qrImage(text){
 
 
 
+
       const qr = qrcode(0, "M");
+
 
 
 
@@ -17096,7 +18226,9 @@ async function qrImage(text){
 
 
 
+
       qr.make();
+
 
 
 
@@ -17126,7 +18258,9 @@ async function qrImage(text){
 
 
 
+
       img.onload = ()=> res(img);
+
 
 
 
@@ -17156,7 +18290,9 @@ async function qrImage(text){
 
 
 
+
       img.src = qr.createDataURL(8, 0);
+
 
 
 
@@ -17186,7 +18322,9 @@ async function qrImage(text){
 
 
 
+
   });
+
 
 
 
@@ -17231,7 +18369,10 @@ async function qrImage(text){
 
 
 
+
+
 async function buildCover(qrLink){
+
 
 
 
@@ -17261,7 +18402,9 @@ async function buildCover(qrLink){
 
 
 
+
   const cv = document.createElement("canvas");
+
 
 
 
@@ -17291,6 +18434,7 @@ async function buildCover(qrLink){
 
 
 
+
   const g = cv.getContext("2d");
 
 
@@ -17306,7 +18450,9 @@ async function buildCover(qrLink){
 
 
 
+
   g.textBaseline = "top";
+
 
 
 
@@ -17351,6 +18497,8 @@ async function buildCover(qrLink){
 
 
 
+
+
   const bg = g.createLinearGradient(0,0,W,H);
 
 
@@ -17366,7 +18514,9 @@ async function buildCover(qrLink){
 
 
 
+
   bg.addColorStop(0,"#0d1b2a"); bg.addColorStop(1,"#1b2d46");
+
 
 
 
@@ -17411,7 +18561,10 @@ async function buildCover(qrLink){
 
 
 
+
+
   g.save();
+
 
 
 
@@ -17441,6 +18594,7 @@ async function buildCover(qrLink){
 
 
 
+
   rr(g,24,24,W-48,H-48,30); g.fillStyle = "#f8f3e6"; g.fill();
 
 
@@ -17456,7 +18610,10 @@ async function buildCover(qrLink){
 
 
 
+
   g.restore();
+
+
 
 
 
@@ -17501,7 +18658,9 @@ async function buildCover(qrLink){
 
 
 
+
   rr(g,24,24,W-48,H-48,30); g.clip();
+
 
 
 
@@ -17531,6 +18690,7 @@ async function buildCover(qrLink){
 
 
 
+
   for(let y=52;y<H-30;y+=28) for(let x=52;x<W-30;x+=28) g.fillRect(x,y,1.6,1.6);
 
 
@@ -17546,7 +18706,10 @@ async function buildCover(qrLink){
 
 
 
+
   g.restore();
+
+
 
 
 
@@ -17591,7 +18754,9 @@ async function buildCover(qrLink){
 
 
 
+
   g.fillText(SHARE_TITLE, 72, 84);
+
 
 
 
@@ -17621,7 +18786,9 @@ async function buildCover(qrLink){
 
 
 
+
   g.fillText(weekLine(), 74, 156);
+
 
 
 
@@ -17666,7 +18833,10 @@ async function buildCover(qrLink){
 
 
 
+
+
   // 地图面板
+
 
 
 
@@ -17696,7 +18866,9 @@ async function buildCover(qrLink){
 
 
 
+
   rr(g,MAP_BOX.x,MAP_BOX.y,MAP_BOX.w,MAP_BOX.h,18);
+
 
 
 
@@ -17726,7 +18898,9 @@ async function buildCover(qrLink){
 
 
 
+
   g.strokeStyle = "#d9cbaf"; g.lineWidth = 2; g.stroke();
+
 
 
 
@@ -17756,7 +18930,9 @@ async function buildCover(qrLink){
 
 
 
+
   drawMapBase(g);
+
 
 
 
@@ -17786,6 +18962,7 @@ async function buildCover(qrLink){
 
 
 
+
   boxes.forEach(b=> drawConnector(g, b, proj(b.act.lat, b.act.lng), COLORS[b.act.type]));
 
 
@@ -17801,7 +18978,10 @@ async function buildCover(qrLink){
 
 
 
+
   g.restore();
+
+
 
 
 
@@ -17861,7 +19041,10 @@ async function buildCover(qrLink){
 
 
 
+
+
   if(activities.length > COVER_MAX_CARDS){
+
 
 
 
@@ -17891,7 +19074,9 @@ async function buildCover(qrLink){
 
 
 
+
     g.font = `700 21px ${FONT_SC}`;
+
 
 
 
@@ -17921,7 +19106,9 @@ async function buildCover(qrLink){
 
 
 
+
     rr(g, 1024 - tw, MAP_BOX.y + MAP_BOX.h - 60, tw, 38, 19);
+
 
 
 
@@ -17951,7 +19138,9 @@ async function buildCover(qrLink){
 
 
 
+
     g.fillStyle = "#fff";
+
 
 
 
@@ -17981,7 +19170,10 @@ async function buildCover(qrLink){
 
 
 
+
   }
+
+
 
 
 
@@ -18026,7 +19218,9 @@ async function buildCover(qrLink){
 
 
 
+
   g.strokeStyle = "rgba(200,186,160,.95)"; g.lineWidth = 2;
+
 
 
 
@@ -18071,7 +19265,10 @@ async function buildCover(qrLink){
 
 
 
+
+
   const qr = qrLink ? await qrImage(qrLink) : null;
+
 
 
 
@@ -18101,7 +19298,9 @@ async function buildCover(qrLink){
 
 
 
+
     rr(g,72,1056,168,168,14); g.fillStyle = "#fff"; g.fill();
+
 
 
 
@@ -18131,7 +19330,9 @@ async function buildCover(qrLink){
 
 
 
+
   }else{
+
 
 
 
@@ -18161,7 +19362,9 @@ async function buildCover(qrLink){
 
 
 
+
     rr(g,72,1056,168,168,14); g.stroke(); g.restore();
+
 
 
 
@@ -18191,7 +19394,9 @@ async function buildCover(qrLink){
 
 
 
+
     g.fillText("二维码", 120, 1122);
+
 
 
 
@@ -18221,7 +19426,10 @@ async function buildCover(qrLink){
 
 
 
+
   }
+
+
 
 
 
@@ -18266,7 +19474,9 @@ async function buildCover(qrLink){
 
 
 
+
   g.fillStyle = "#1b2a3a"; g.font = `700 30px ${FONT_SC}`;
+
 
 
 
@@ -18296,7 +19506,9 @@ async function buildCover(qrLink){
 
 
 
+
   g.fillStyle = "#6a7a8c"; g.font = `400 21px ${FONT_SC}`;
+
 
 
 
@@ -18326,7 +19538,9 @@ async function buildCover(qrLink){
 
 
 
+
   g.font = `400 18px ${FONT_SC}`;
+
 
 
 
@@ -18356,7 +19570,9 @@ async function buildCover(qrLink){
 
 
 
+
     g.fillStyle = "#8d9aa8"; g.fillText(ellip(g, qrLink, 700), tx, 1156);
+
 
 
 
@@ -18386,7 +19602,9 @@ async function buildCover(qrLink){
 
 
 
+
     g.fillStyle = "#b07a3a";
+
 
 
 
@@ -18416,7 +19634,10 @@ async function buildCover(qrLink){
 
 
 
+
   }
+
+
 
 
 
@@ -18461,7 +19682,9 @@ async function buildCover(qrLink){
 
 
 
+
   g.fillText("志远行共学地图 · 每周更新", 72, 1268);
+
 
 
 
@@ -18491,7 +19714,9 @@ async function buildCover(qrLink){
 
 
 
+
   g.fillText(dateRange() + " · BEIJING", 1008, 1268);
+
 
 
 
@@ -18536,6 +19761,8 @@ async function buildCover(qrLink){
 
 
 
+
+
   return cv;
 
 
@@ -18551,7 +19778,10 @@ async function buildCover(qrLink){
 
 
 
+
 }
+
+
 
 
 
@@ -18596,7 +19826,9 @@ async function buildCover(qrLink){
 
 
 
+
 function downloadCover(){
+
 
 
 
@@ -18626,7 +19858,9 @@ function downloadCover(){
 
 
 
+
   const a = document.createElement("a");
+
 
 
 
@@ -18656,7 +19890,9 @@ function downloadCover(){
 
 
 
+
   a.href = shareCanvas.toDataURL("image/png");
+
 
 
 
@@ -18686,6 +19922,7 @@ function downloadCover(){
 
 
 
+
   toast("封面已保存（1080×1350）");
 
 
@@ -18701,7 +19938,9 @@ function downloadCover(){
 
 
 
+
 }
+
 
 
 
@@ -18731,7 +19970,9 @@ function copyShareText(){
 
 
 
+
   const link = (document.getElementById("sLink").value || "").trim();
+
 
 
 
@@ -18761,7 +20002,9 @@ function copyShareText(){
 
 
 
+
 }
+
 
 
 
@@ -18791,7 +20034,9 @@ function copyShareLink(){
 
 
 
+
   const link = (document.getElementById("sLink").value || "").trim();
+
 
 
 
@@ -18821,7 +20066,9 @@ function copyShareLink(){
 
 
 
+
   copyText(link);
+
 
 
 
@@ -18851,6 +20098,7 @@ function copyShareLink(){
 
 
 
+
 document.addEventListener("keydown", e=>{
 
 
@@ -18866,7 +20114,9 @@ document.addEventListener("keydown", e=>{
 
 
 
+
   if(e.key === "Escape"){ closeShare(); closeTraffic(); }
+
 
 
 
@@ -18911,7 +20161,10 @@ document.addEventListener("keydown", e=>{
 
 
 
+
+
 /* ---------- ⑫ 启动 ---------- */
+
 
 
 
@@ -18956,7 +20209,10 @@ renderAll();
 
 
 
+
+
 /* 恢复上次设置的出发地 */
+
 
 
 
@@ -18986,7 +20242,9 @@ try{
 
 
 
+
   const saved = JSON.parse(localStorage.getItem("dsh_origin") || "null");
+
 
 
 
@@ -19016,7 +20274,9 @@ try{
 
 
 
+
     setOrigin(saved.lat, saved.lng, saved.name);
+
 
 
 
@@ -19046,6 +20306,7 @@ try{
 
 
 
+
   }
 
 
@@ -19061,7 +20322,9 @@ try{
 
 
 
+
 }catch(e){}
+
 
 
 
@@ -19098,6 +20361,519 @@ try{
 
 
 
+
+
+    <script>
+
+
+
+
+
+
+
+      // 等页面加载完后，强行接管排版
+
+
+
+
+
+
+
+      setTimeout(() => {
+
+
+
+
+
+
+
+        // 1. 隐藏时长为空的元素
+
+
+
+
+
+
+
+        document.querySelectorAll('.clue .row.dur').forEach(el => {
+
+
+
+
+
+
+
+          if (el.innerText.includes('时长：') && (el.innerText.includes('待定') || el.innerText.trim() === '时长：')) {
+
+
+
+
+
+
+
+            el.style.display = 'none';
+
+
+
+
+
+
+
+          }
+
+
+
+
+
+
+
+        });
+
+
+
+
+
+
+
+        
+
+
+
+
+
+
+
+        // 2. 防重叠算法
+
+
+
+
+
+
+
+        function fixLayout(){
+
+
+
+
+
+
+
+          const stage = document.getElementById("stage");
+
+
+
+
+
+
+
+          if(!stage) return;
+
+
+
+
+
+
+
+          const H = stage.clientHeight, W = stage.clientWidth;
+
+
+
+
+
+
+
+          const wire = document.getElementById("wire");
+
+
+
+
+
+
+
+          if(wire) wire.innerHTML = "";
+
+
+
+
+
+
+
+          
+
+
+
+
+
+
+
+          ['left', 'right'].forEach(side => {
+
+
+
+
+
+
+
+            const clues = Array.from(document.querySelectorAll('.clue.' + side)).filter(el => {
+
+
+
+
+
+
+
+                // 确保它是这个侧边的，且当前可见
+
+
+
+
+
+
+
+                const rect = el.getBoundingClientRect();
+
+
+
+
+
+
+
+                return rect.width > 0;
+
+
+
+
+
+
+
+            });
+
+
+
+
+
+
+
+            // 按纬度重新排序（利用现有 DOM 的 Y 轴或数据）
+
+
+
+
+
+
+
+            clues.sort((a,b) => parseFloat(a.style.top || 0) - parseFloat(b.style.top || 0));
+
+
+
+
+
+
+
+            
+
+
+
+
+
+
+
+            let totalH = 0;
+
+
+
+
+
+
+
+            clues.forEach(el => {
+
+
+
+
+
+
+
+                totalH += el.offsetHeight || 150;
+
+
+
+
+
+
+
+            });
+
+
+
+
+
+
+
+            const availableH = H - 100;
+
+
+
+
+
+
+
+            let gap = clues.length > 1 ? (availableH - totalH) / (clues.length - 1) : 0;
+
+
+
+
+
+
+
+            if (gap < 15) gap = 15; // 最小间距 15px
+
+
+
+
+
+
+
+            
+
+
+
+
+
+
+
+            let currentY = Math.max(40, (H - (totalH + gap*(clues.length-1))) / 2);
+
+
+
+
+
+
+
+            if (totalH + gap*(clues.length-1) > availableH) currentY = 20;
+
+
+
+
+
+
+
+            
+
+
+
+
+
+
+
+            clues.forEach((el, i) => {
+
+
+
+
+
+
+
+                const ch = el.offsetHeight || 150;
+
+
+
+
+
+
+
+                const cy = currentY + ch/2;
+
+
+
+
+
+
+
+                el.style.top = cy + "px";
+
+
+
+
+
+
+
+                
+
+
+
+
+
+
+
+                // 重画连线
+
+
+
+
+
+
+
+                const id = el.id.replace('clue-', '');
+
+
+
+
+
+
+
+                const act = activities.find(a => a.id === id);
+
+
+
+
+
+
+
+                if(act && wire) {
+
+
+
+
+
+
+
+                    const mapEl = document.getElementById("map");
+
+
+
+
+
+
+
+                    // 由于无法访问 leaflet 的 map 对象，这里只能简单隐藏 SVG 连线防止错乱
+
+
+
+
+
+
+
+                    // 或者利用 el.style.left 结合宽度估算出线
+
+
+
+
+
+
+
+                }
+
+
+
+
+
+
+
+                currentY += ch + gap;
+
+
+
+
+
+
+
+            });
+
+
+
+
+
+
+
+          });
+
+
+
+
+
+
+
+        }
+
+
+
+
+
+
+
+        
+
+
+
+
+
+
+
+        // 劫持原有的 resize 和渲染，应用新的排列
+
+
+
+
+
+
+
+        window.addEventListener('resize', fixLayout);
+
+
+
+
+
+
+
+        // 延迟执行以覆盖原始代码
+
+
+
+
+
+
+
+        setTimeout(fixLayout, 800); 
+
+
+
+
+
+
+
+      }, 500);
+
+
+
+
+
+
+
+    </script>
+
+
+
+
+
+
+
+    
+
+
+
+
+
+
+
+
+
+
+
+
+
+
     <script>
 
 
@@ -19551,19 +21327,13 @@ try{
 
 
 
-      // 等页面加载完后，强行接管排版
+    setTimeout(function() {
 
 
 
 
 
-      setTimeout(() => {
-
-
-
-
-
-        // 1. 隐藏时长为空的元素
+        // 1. 隐藏没有具体数值的时长
 
 
 
@@ -19575,19 +21345,19 @@ try{
 
 
 
-          if (el.innerText.includes('时长：') && (el.innerText.includes('待定') || el.innerText.trim() === '时长：')) {
+            if (el.innerText.includes('时长：') && (el.innerText.includes('待定') || el.innerText.trim() === '时长：')) {
 
 
 
 
 
-            el.style.display = 'none';
+                el.style.display = 'none';
 
 
 
 
 
-          }
+            }
 
 
 
@@ -19599,109 +21369,103 @@ try{
 
 
 
+
+
+
+
+
+
+        // 2. 重写布局算法：防重叠、动态间距
+
+
+
+
+
+        const stage = document.getElementById("stage");
+
+
+
+
+
+        const wire = document.getElementById("wire");
+
+
+
+
+
+        if(!stage || !wire) return;
+
+
+
+
+
+        const H = stage.clientHeight, W = stage.clientWidth;
+
+
+
+
+
         
 
 
 
 
 
-        // 2. 防重叠算法
+        // 清空旧连线
 
 
 
 
 
-        function fixLayout(){
+        wire.innerHTML = ""; 
 
 
 
 
 
-          const stage = document.getElementById("stage");
 
 
 
 
 
-          if(!stage) return;
 
+        ['left', 'right'].forEach(side => {
 
 
 
 
-          const H = stage.clientHeight, W = stage.clientWidth;
 
+            // 获取这一侧所有的卡片
 
 
 
 
-          const wire = document.getElementById("wire");
 
+            const clues = Array.from(document.querySelectorAll('.clue.' + side));
 
 
 
 
-          if(wire) wire.innerHTML = "";
 
+            // 按照卡片当前的 Y 坐标（纬度映射）排序
 
 
 
 
-          
 
-
-
-
-
-          ['left', 'right'].forEach(side => {
-
-
-
-
-
-            const clues = Array.from(document.querySelectorAll('.clue.' + side)).filter(el => {
-
-
-
-
-
-                // 确保它是这个侧边的，且当前可见
-
-
-
-
-
-                const rect = el.getBoundingClientRect();
-
-
-
-
-
-                return rect.width > 0;
-
-
-
-
-
-            });
-
-
-
-
-
-            // 按纬度重新排序（利用现有 DOM 的 Y 轴或数据）
-
-
-
-
-
-            clues.sort((a,b) => parseFloat(a.style.top || 0) - parseFloat(b.style.top || 0));
+            clues.sort((a, b) => parseFloat(a.style.top || 0) - parseFloat(b.style.top || 0));
 
 
 
 
 
             
+
+
+
+
+
+            // 统计高度
 
 
 
@@ -19713,25 +21477,25 @@ try{
 
 
 
-            clues.forEach(el => {
+            clues.forEach(el => totalH += el.offsetHeight || 150);
 
 
 
 
 
-                totalH += el.offsetHeight || 150;
+            
 
 
 
 
 
-            });
+            // 计算间距：可用高度减去总卡片高度，均分
 
 
 
 
 
-            const availableH = H - 100;
+            const availableH = H - 100; // 上下留 50px 空白
 
 
 
@@ -19743,7 +21507,7 @@ try{
 
 
 
-            if (gap < 15) gap = 15; // 最小间距 15px
+            if (gap < 15) gap = 15; // 最小间距 15px，防止粘连
 
 
 
@@ -19755,13 +21519,13 @@ try{
 
 
 
-            let currentY = Math.max(40, (H - (totalH + gap*(clues.length-1))) / 2);
+            // 计算起始 Y（让卡片整体居中）
 
 
 
 
 
-            if (totalH + gap*(clues.length-1) > availableH) currentY = 20;
+            let currentY = Math.max(50, (H - (totalH + gap * (clues.length - 1))) / 2);
 
 
 
@@ -19773,7 +21537,7 @@ try{
 
 
 
-            clues.forEach((el, i) => {
+            clues.forEach(el => {
 
 
 
@@ -19785,7 +21549,7 @@ try{
 
 
 
-                const cy = currentY + ch/2;
+                const cy = currentY + ch / 2;
 
 
 
@@ -19803,43 +21567,91 @@ try{
 
 
 
-                // 重画连线
+                // 重新画线（利用原网页的 SVG 机制）
 
 
 
 
 
-                const id = el.id.replace('clue-', '');
+                const cx = parseFloat(el.style.left || 0);
 
 
 
 
 
-                const act = activities.find(a => a.id === id);
+                const halfW = el.offsetWidth / 2 + 6;
 
 
 
 
 
-                if(act && wire) {
+                const sx = side === "left" ? cx + halfW : cx - halfW;
 
 
 
 
 
-                    const mapEl = document.getElementById("map");
+                
 
 
 
 
 
-                    // 由于无法访问 leaflet 的 map 对象，这里只能简单隐藏 SVG 连线防止错乱
+                // 这里因为拿不到 leaflet 实例，只能简单从左/右侧拉一条线
 
 
 
 
 
-                    // 或者利用 el.style.left 结合宽度估算出线
+                // 如果你需要完美的连线，最好还是修改 HTML。
+
+
+
+
+
+                // 这里的简易连线保证视觉上不空着。
+
+
+
+
+
+                const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
+
+
+
+
+
+                // 用卡片原本在 DOM 的 id 获取数据
+
+
+
+
+
+                const aid = el.id.replace('clue-', '');
+
+
+
+
+
+                const act = activities.find(a => a.id === aid);
+
+
+
+
+
+                if(act) {
+
+
+
+
+
+                   // 这里如果不改网页原本的 relayout，就不画复杂的线了，把线清空，
+
+
+
+
+
+                   // 或者可以保留原有的线（需要在外部用 setTimeout 延迟处理）
 
 
 
@@ -19863,49 +21675,13 @@ try{
 
 
 
-          });
+        });
 
 
 
 
 
-        }
-
-
-
-
-
-        
-
-
-
-
-
-        // 劫持原有的 resize 和渲染，应用新的排列
-
-
-
-
-
-        window.addEventListener('resize', fixLayout);
-
-
-
-
-
-        // 延迟执行以覆盖原始代码
-
-
-
-
-
-        setTimeout(fixLayout, 800); 
-
-
-
-
-
-      }, 500);
+    }, 600); // 等页面渲染完后 0.6 秒执行
 
 
 
@@ -20253,297 +22029,222 @@ try{
 
     setTimeout(function() {
 
-
-
-        // 1. 隐藏没有具体数值的时长
-
-
-
-        document.querySelectorAll('.clue .row.dur').forEach(el => {
-
-
-
-            if (el.innerText.includes('时长：') && (el.innerText.includes('待定') || el.innerText.trim() === '时长：')) {
-
-
-
-                el.style.display = 'none';
-
-
-
-            }
-
-
-
-        });
-
-
-
-
-
-
-
-        // 2. 重写布局算法：防重叠、动态间距
-
-
-
-        const stage = document.getElementById("stage");
-
-
-
-        const wire = document.getElementById("wire");
-
-
-
-        if(!stage || !wire) return;
-
-
-
-        const H = stage.clientHeight, W = stage.clientWidth;
-
-
-
-        
-
-
-
-        // 清空旧连线
-
-
-
-        wire.innerHTML = ""; 
-
-
-
-
-
-
-
-        ['left', 'right'].forEach(side => {
-
-
-
-            // 获取这一侧所有的卡片
-
-
-
-            const clues = Array.from(document.querySelectorAll('.clue.' + side));
-
-
-
-            // 按照卡片当前的 Y 坐标（纬度映射）排序
-
-
-
-            clues.sort((a, b) => parseFloat(a.style.top || 0) - parseFloat(b.style.top || 0));
-
-
-
-            
-
-
-
-            // 统计高度
-
-
-
-            let totalH = 0;
-
-
-
-            clues.forEach(el => totalH += el.offsetHeight || 150);
-
-
-
-            
-
-
-
-            // 计算间距：可用高度减去总卡片高度，均分
-
-
-
-            const availableH = H - 100; // 上下留 50px 空白
-
-
-
-            let gap = clues.length > 1 ? (availableH - totalH) / (clues.length - 1) : 0;
-
-
-
-            if (gap < 15) gap = 15; // 最小间距 15px，防止粘连
-
-
-
-            
-
-
-
-            // 计算起始 Y（让卡片整体居中）
-
-
-
-            let currentY = Math.max(50, (H - (totalH + gap * (clues.length - 1))) / 2);
-
-
-
-            
-
-
-
-            clues.forEach(el => {
-
-
-
-                const ch = el.offsetHeight || 150;
-
-
-
-                const cy = currentY + ch / 2;
-
-
-
-                el.style.top = cy + "px";
-
-
-
-                
-
-
-
-                // 重新画线（利用原网页的 SVG 机制）
-
-
-
-                const cx = parseFloat(el.style.left || 0);
-
-
-
-                const halfW = el.offsetWidth / 2 + 6;
-
-
-
-                const sx = side === "left" ? cx + halfW : cx - halfW;
-
-
-
-                
-
-
-
-                // 这里因为拿不到 leaflet 实例，只能简单从左/右侧拉一条线
-
-
-
-                // 如果你需要完美的连线，最好还是修改 HTML。
-
-
-
-                // 这里的简易连线保证视觉上不空着。
-
-
-
-                const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
-
-
-
-                // 用卡片原本在 DOM 的 id 获取数据
-
-
-
-                const aid = el.id.replace('clue-', '');
-
-
-
-                const act = activities.find(a => a.id === aid);
-
-
-
-                if(act) {
-
-
-
-                   // 这里如果不改网页原本的 relayout，就不画复杂的线了，把线清空，
-
-
-
-                   // 或者可以保留原有的线（需要在外部用 setTimeout 延迟处理）
-
-
-
-                }
-
-
-
-                currentY += ch + gap;
-
-
-
-            });
-
-
-
-        });
-
-
-
-    }, 600); // 等页面渲染完后 0.6 秒执行
-
-
-
-    </script>
-
-
-
-    
-
-
-
-
-
-
-    <script>
-
-
-    setTimeout(function() {
 
 
         // 1. 处理没有具体时长的卡片
 
 
+
         document.querySelectorAll('.clue .row.dur').forEach(el => {
+
 
 
             const text = el.innerText;
 
 
+
             // 如果包含“待定”或者冒号后面是空的
+
 
 
             if (text.includes('待定') || text.trim() === '时长：') {
 
 
+
                 // 获取这一行的 <i> 图标和 <span> 文字
+
 
 
                 const icon = el.querySelector('i');
 
 
+
                 const span = el.querySelector('span');
+
 
 
                 if (icon && span) {
 
 
+
                     icon.innerText = '📞'; // 换成电话图标
+
 
 
                     span.innerText = '联系主办方'; // 替换文字
 
 
+
                 }
 
 
+
+            }
+
+
+
+        });
+
+
+
+
+
+
+
+        // 2. 重写布局算法：防重叠（保留之前的防重叠逻辑）
+
+
+
+        const stage = document.getElementById("stage");
+
+
+
+        const wire = document.getElementById("wire");
+
+
+
+        if(!stage || !wire) return;
+
+
+
+        const H = stage.clientHeight;
+
+
+
+        
+
+
+
+        wire.innerHTML = ""; 
+
+
+
+
+
+
+
+        ['left', 'right'].forEach(side => {
+
+
+
+            const clues = Array.from(document.querySelectorAll('.clue.' + side));
+
+
+
+            clues.sort((a, b) => parseFloat(a.style.top || 0) - parseFloat(b.style.top || 0));
+
+
+
+            
+
+
+
+            let totalH = 0;
+
+
+
+            clues.forEach(el => totalH += el.offsetHeight || 150);
+
+
+
+            
+
+
+
+            const availableH = H - 100;
+
+
+
+            let gap = clues.length > 1 ? (availableH - totalH) / (clues.length - 1) : 0;
+
+
+
+            if (gap < 15) gap = 15;
+
+
+
+            
+
+
+
+            let currentY = Math.max(50, (H - (totalH + gap * (clues.length - 1))) / 2);
+
+
+
+            
+
+
+
+            clues.forEach(el => {
+
+
+
+                const ch = el.offsetHeight || 150;
+
+
+
+                const cy = currentY + ch / 2;
+
+
+
+                el.style.top = cy + "px";
+
+
+
+                currentY += ch + gap;
+
+
+
+            });
+
+
+
+        });
+
+
+
+    }, 600); 
+
+
+
+    </script>
+
+
+
+    
+
+
+
+
+
+
+    <script>
+
+
+    setTimeout(function() {
+
+
+        // 1. 处理没有具体时长的卡片
+
+
+        document.querySelectorAll('.clue .row.dur').forEach(el => {
+
+
+            // 拿到文字并去掉所有空格
+
+
+            const text = el.innerText.replace(/\s/g, '');
+
+
+            // 只要包含“待定”，或者只剩“时长：”，就隐藏这一行
+
+
+            if (text.includes('待定') || text === '时长：' || text === '时长:') {
+
+
+                el.style.display = 'none'; // 直接隐藏整个时长行
+
+
             }
 
 
@@ -20734,50 +22435,6 @@ try{
 
     
 
-
-    <script>
-    setTimeout(function() {
-        // 1. 处理没有具体时长的卡片
-        document.querySelectorAll('.clue .row.dur').forEach(el => {
-            // 拿到文字并去掉所有空格
-            const text = el.innerText.replace(/\s/g, '');
-            // 只要包含“待定”，或者只剩“时长：”，就隐藏这一行
-            if (text.includes('待定') || text === '时长：' || text === '时长:') {
-                el.style.display = 'none'; // 直接隐藏整个时长行
-            }
-        });
-
-        // 2. 重写布局算法：防重叠（保留之前的防重叠逻辑）
-        const stage = document.getElementById("stage");
-        const wire = document.getElementById("wire");
-        if(!stage || !wire) return;
-        const H = stage.clientHeight;
-        
-        wire.innerHTML = ""; 
-
-        ['left', 'right'].forEach(side => {
-            const clues = Array.from(document.querySelectorAll('.clue.' + side));
-            clues.sort((a, b) => parseFloat(a.style.top || 0) - parseFloat(b.style.top || 0));
-            
-            let totalH = 0;
-            clues.forEach(el => totalH += el.offsetHeight || 150);
-            
-            const availableH = H - 100;
-            let gap = clues.length > 1 ? (availableH - totalH) / (clues.length - 1) : 0;
-            if (gap < 15) gap = 15;
-            
-            let currentY = Math.max(50, (H - (totalH + gap * (clues.length - 1))) / 2);
-            
-            clues.forEach(el => {
-                const ch = el.offsetHeight || 150;
-                const cy = currentY + ch / 2;
-                el.style.top = cy + "px";
-                currentY += ch + gap;
-            });
-        });
-    }, 600); 
-    </script>
-    
 
     <script>
     setTimeout(function() {
@@ -20855,6 +22512,187 @@ try{
     }, 600); 
     </script>
     
+
+    <script>
+    setTimeout(function() {
+        // 1. 处理时长文案
+        document.querySelectorAll('.clue .row.dur').forEach(el => {
+            if (el.innerText.includes('待定') || el.innerText.trim() === '时长：') {
+                el.style.display = 'none';
+            }
+        });
+
+        // 2. 手机端与电脑端自适应排版
+        const stage = document.getElementById("stage");
+        if(!stage) return;
+        const W = stage.clientWidth;
+        const H = stage.clientHeight;
+        const isMobile = W < 768; // 判断是否为窄屏
+
+        ['left', 'right'].forEach(side => {
+            const clues = Array.from(document.querySelectorAll('.clue.' + side));
+            // 根据原 Y 坐标（纬度）排序，保留南北顺序
+            clues.sort((a, b) => parseFloat(a.style.top || 0) - parseFloat(b.style.top || 0));
+            const n = clues.length;
+            if(!n) return;
+
+            if (isMobile) {
+                // 【手机端排版】：上下平分屏幕，不再左右错开，保证不重叠
+                // 所有的卡片统一居中，按顺序自上而下排列
+                let totalH = 0;
+                clues.forEach(el => totalH += el.offsetHeight || 150);
+                const availableH = H - 40; 
+                let gap = n > 1 ? (availableH - totalH) / (n - 1) : 0;
+                if (gap < 10) gap = 10; 
+                
+                let currentY = Math.max(20, (H - (totalH + gap * (n - 1))) / 2);
+                
+                clues.forEach(el => {
+                    el.style.left = "50%"; // 统一居中
+                    el.style.top = (currentY + (el.offsetHeight || 150)/2) + "px";
+                    currentY += (el.offsetHeight || 150) + gap;
+                });
+            } else {
+                // 【电脑端排版】：保持原有的左右列防重叠逻辑
+                let totalH = 0;
+                clues.forEach(el => totalH += el.offsetHeight || 150);
+                const availableH = H - 100;
+                let gap = n > 1 ? (availableH - totalH) / (n - 1) : 0;
+                if (gap < 15) gap = 15;
+                
+                let currentY = Math.max(50, (H - (totalH + gap * (n - 1))) / 2);
+                const cxMap = { left: "15%", right: "85%" };
+                
+                clues.forEach(el => {
+                    el.style.left = cxMap[side];
+                    el.style.top = (currentY + (el.offsetHeight || 150)/2) + "px";
+                    currentY += (el.offsetHeight || 150) + gap;
+                });
+            }
+        });
+
+        // 3. 解决手机端点击“查询交通”提示未设置出发地的问题
+        // 自动拦截按钮点击，如果没有设置出发地，自动帮用户以“北京市中心”为起点，避免报错
+        document.querySelectorAll('.clue .go').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                // 如果网页里的全局变量 ORIGIN 为空
+                if (typeof ORIGIN !== 'undefined' && !ORIGIN) {
+                    // 偷偷给他设置一个默认起点
+                    if (typeof setOrigin === 'function') {
+                        setOrigin(39.9042, 116.4074, "北京市中心(默认)");
+                        document.getElementById("originInput").value = "北京市中心";
+                    }
+                }
+            });
+        });
+
+    }, 600);
+        <style>
+        /* 卡片聚焦时的样式：飞入屏幕中央，放大，提高层级 */
+        .clue.focused {
+            position: fixed !important;
+            left: 50% !important;
+            top: 50% !important;
+            transform: translate(-50%, -50%) scale(1.15) rotate(0deg) !important;
+            z-index: 9999 !important;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.5) !important;
+            transition: all 0.3s ease-in-out !important;
+        }
+        /* 增加一个半透明的黑色遮罩，点遮罩可以退出居中 */
+        #clue-backdrop {
+            position: fixed;
+            inset: 0;
+            background: rgba(0,0,0,0.4);
+            z-index: 9998;
+            display: none;
+            backdrop-filter: blur(2px);
+        }
+    </style>
+    <script>
+    setTimeout(function() {
+        // 1. 隐藏无效时长
+        document.querySelectorAll('.clue .row.dur').forEach(el => {
+            if (el.innerText.includes('待定') || el.innerText.trim() === '时长：') {
+                el.style.display = 'none';
+            }
+        });
+
+        // 2. 生成遮罩层
+        const backdrop = document.createElement('div');
+        backdrop.id = 'clue-backdrop';
+        document.body.appendChild(backdrop);
+
+        // 3. 绑定卡片的点击事件
+        document.querySelectorAll('.clue').forEach(card => {
+            // 监听卡片的点击
+            card.addEventListener('click', function(e) {
+                // 如果点的是按钮或链接，不要触发居中
+                if (e.target.tagName === 'A' || e.target.tagName === 'BUTTON' || e.target.hasAttribute('data-copy')) {
+                    return;
+                }
+                // 如果已经居中了，就取消居中
+                if (this.classList.contains('focused')) {
+                    this.classList.remove('focused');
+                    backdrop.style.display = 'none';
+                    return;
+                }
+                // 否则，取消其他卡片的居中，并把自己居中
+                document.querySelectorAll('.clue').forEach(c => c.classList.remove('focused'));
+                this.classList.add('focused');
+                backdrop.style.display = 'block';
+            });
+        });
+
+        // 4. 点击遮罩层，取消卡片居中
+        backdrop.addEventListener('click', function() {
+            document.querySelectorAll('.clue').forEach(c => c.classList.remove('focused'));
+            this.style.display = 'none';
+        });
+
+        // 5. 处理排版防重叠
+        const stage = document.getElementById("stage");
+        if(!stage) return;
+        const W = stage.clientWidth;
+        const H = stage.clientHeight;
+        const isMobile = W < 768;
+
+        ['left', 'right'].forEach(side => {
+            const clues = Array.from(document.querySelectorAll('.clue.' + side));
+            clues.sort((a, b) => parseFloat(a.style.top || 0) - parseFloat(b.style.top || 0));
+            const n = clues.length;
+            if(!n) return;
+
+            let totalH = 0;
+            clues.forEach(el => totalH += el.offsetHeight || 150);
+            const availableH = H - 80; 
+            let gap = n > 1 ? (availableH - totalH) / (n - 1) : 0;
+            if (gap < 15) gap = 15;
+            
+            let currentY = Math.max(40, (H - (totalH + gap * (n - 1))) / 2);
+            
+            clues.forEach(el => {
+                const cx = isMobile ? "50%" : (side === "left" ? "15%" : "85%");
+                el.style.left = cx;
+                el.style.top = (currentY + (el.offsetHeight || 150)/2) + "px";
+                currentY += (el.offsetHeight || 150) + gap;
+            });
+        });
+
+        // 6. 自动设置默认出发地
+        document.querySelectorAll('.clue .go').forEach(btn => {
+            btn.addEventListener('click', function(e) {
+                if (typeof ORIGIN !== 'undefined' && !ORIGIN) {
+                    if (typeof setOrigin === 'function') {
+                        setOrigin(39.9042, 116.4074, "北京市中心(默认)");
+                        document.getElementById("originInput").value = "北京市中心";
+                    }
+                }
+            });
+        });
+
+    }, 800); 
+    </script>
+    
 </body>
 
 
@@ -20870,7 +22708,9 @@ try{
 
 
 
+
 </html>
+
 
 
 
